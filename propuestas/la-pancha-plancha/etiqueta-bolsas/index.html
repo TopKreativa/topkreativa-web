@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#0D0D0D">
+<meta property="og:title" content="Etiqueta de bolsas · Propuesta para La Pancha Plancha">
+<meta property="og:description" content="Una etiqueta adhesiva por bolsa, impresa sola al embolsar. Top Kreativa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<title>Presupuesto · Etiqueta de bolsas · La Pancha Plancha</title>
+<style>
+:root{--negro:#0D0D0D;--mag:#D6006E;--verde:#00C853;--crema:#F5F5F0;--gris:#6b6b66;--linea:#e2e1da}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;color:var(--negro);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:10.5pt;line-height:1.5}
+.pag{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;background:var(--crema);padding:.7in .75in .8in}
+.pag:last-child{page-break-after:auto}
+.mono{font-family:"IBM Plex Mono",monospace}
+.marca{font-weight:900;letter-spacing:-.035em}
+.marca span{color:var(--mag)}
+
+/* portada */
+.portada{background:var(--negro);color:var(--crema);padding:.75in}
+.portada .marca{font-size:26pt}
+.portada .eti{position:absolute;top:.8in;right:.75in;font-family:"IBM Plex Mono";font-size:8.5pt;letter-spacing:.12em;color:#9b9b95;text-transform:uppercase}
+.portada .centro{position:absolute;left:.75in;right:.75in;top:3.1in}
+.portada .k{font-family:"IBM Plex Mono";font-size:9pt;letter-spacing:.18em;text-transform:uppercase;color:var(--mag)}
+.portada h1{font-size:50pt;line-height:.98;font-weight:900;letter-spacing:-.04em;margin:14px 0 18px}
+.portada h1 em{font-style:normal;color:var(--mag)}
+.portada .bajada{font-size:13pt;color:#c9c9c2;max-width:5.4in}
+.portada .cliente{position:absolute;left:.75in;bottom:2.2in;display:flex;align-items:center;gap:18px}
+.portada .cliente .logo{background:var(--crema);border-radius:12px;padding:10px 16px}
+.portada .cliente img{height:54px;display:block}
+.portada .cliente .txt{font-size:10pt;color:#9b9b95}
+.portada .cliente .txt b{display:block;color:var(--crema);font-size:14pt;font-weight:700}
+.portada .total{position:absolute;right:.75in;bottom:2.2in;text-align:right}
+.portada .total .n{font-size:38pt;font-weight:900;letter-spacing:-.03em;color:var(--crema)}
+.portada .total .n small{font-size:13pt;font-weight:500;color:#9b9b95;letter-spacing:0}
+.portada .total .l{font-family:"IBM Plex Mono";font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
+.portada .pie{position:absolute;left:.75in;right:.75in;bottom:.7in;border-top:1px solid #2b2b2b;padding-top:14px;display:flex;justify-content:space-between;font-family:"IBM Plex Mono";font-size:8.5pt;color:#8a8a84}
+
+/* interiores */
+.cab{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--negro);padding-bottom:10px;margin-bottom:26px}
+.cab .marca{font-size:15pt}
+.cab .mono{font-size:8pt;color:var(--gris);letter-spacing:.08em;text-transform:uppercase}
+.sec{margin-bottom:24px}
+.sec h2{display:flex;align-items:baseline;gap:12px;font-size:19pt;font-weight:900;letter-spacing:-.03em;margin-bottom:10px}
+.sec h2 .num{font-family:"IBM Plex Mono";font-weight:500;font-size:10pt;color:var(--mag);letter-spacing:.05em}
+p{margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.chip{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:9.5pt;font-weight:500}
+.chip b{color:var(--mag)}
+.dos{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start}
+
+/* pasos */
+.pasos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.paso{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:14px 16px;position:relative}
+.paso .n{font-family:"IBM Plex Mono";font-size:9pt;font-weight:500;color:#fff;background:var(--negro);border-radius:8px;display:inline-block;padding:2px 8px;margin-bottom:8px}
+.paso h3{font-size:11.5pt;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
+.paso p{font-size:9.3pt;color:#3a3a37;margin:0;line-height:1.45}
+.paso.dest{background:var(--negro);border-color:var(--negro);color:var(--crema)}
+.paso.dest .n{background:var(--mag)}
+.paso.dest p{color:#c9c9c2}
+
+/* etiqueta de muestra */
+.muestra{background:#fff;border:1px dashed #b9b8b0;border-radius:6px;width:2.75in;height:2.75in;padding:.17in .19in;display:flex;flex-direction:column;margin:0 auto}
+.muestra img{height:.42in;align-self:center;filter:grayscale(1) contrast(1.4)}
+.muestra .r{border-top:2px solid #111;margin:.08in 0 .07in}
+.muestra .k{font-size:5.5pt;letter-spacing:.16em;font-weight:700;color:#333}
+.muestra .nom{font-size:17pt;font-weight:900;line-height:1;letter-spacing:-.02em;margin:2px 0 .07in}
+.muestra .ot{font-size:13pt;font-weight:700;letter-spacing:-.01em}
+.muestra .bol{margin-top:auto;background:#111;color:#fff;border-radius:5px;display:flex;justify-content:space-between;align-items:center;padding:5px 9px}
+.muestra .bol span{font-size:5.5pt;letter-spacing:.14em;font-weight:700}
+.muestra .bol b{font-size:17pt;font-weight:900}
+.muestra .pie{display:flex;justify-content:space-between;font-size:5pt;margin-top:5px;color:#333}
+.leyenda{font-family:"IBM Plex Mono";font-size:8pt;color:var(--gris);text-align:center;margin-top:8px}
+.impresora{margin-top:16px;background:#fff;border-left:4px solid var(--verde);border-radius:8px;padding:10px 14px;font-size:9.3pt}
+.impresora b{display:block;font-size:10pt}
+
+/* checklist */
+.check{list-style:none}
+.check li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:9.8pt}
+.check li .c{flex:0 0 18px;height:18px;border:2px solid var(--negro);border-radius:5px;margin-top:2px}
+.check li b{font-weight:700}
+
+/* valor */
+.tabla{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--linea);border-radius:12px;overflow:hidden;font-size:10pt}
+.tabla td{padding:11px 16px;border-bottom:1px solid var(--linea)}
+.tabla tr:last-child td{border-bottom:0}
+.tabla td:last-child{text-align:right;font-family:"IBM Plex Mono";font-weight:500;white-space:nowrap}
+.tabla .h{font-family:"IBM Plex Mono";font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);background:#fafaf7}
+.tabla .desc td{color:var(--mag)}
+.tabla .sub td{background:#fafaf7;font-weight:700}
+.tabla .tot td{background:var(--negro);color:var(--crema);font-size:13pt;font-weight:900}
+.tabla .tot td:last-child{color:#fff;font-family:"DM Sans";font-weight:900;font-size:16pt;letter-spacing:-.02em}
+.tabla .iva td{color:var(--gris);font-size:9.3pt}
+.nota{font-size:8.8pt;color:var(--gris);margin-top:8px}
+
+/* condiciones */
+.conds{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cond{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:13px 16px;font-size:9.4pt}
+.cond .t{font-family:"IBM Plex Mono";font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-bottom:5px}
+.cond.si .t{color:#00963f}
+.cond.no .t{color:var(--gris)}
+.cond.ad{grid-column:1 / -1;border-color:var(--mag);background:#fff5fa}
+.cond.ad .t{color:var(--mag)}
+.cond p{margin:0}
+
+.pagpie{position:absolute;left:.75in;right:.75in;bottom:.45in;display:flex;justify-content:space-between;font-family:"IBM Plex Mono";font-size:7.5pt;color:var(--gris)}
+.firma{position:absolute;left:.75in;right:.75in;bottom:.5in;display:flex;justify-content:space-between;align-items:center;background:var(--negro);color:var(--crema);border-radius:12px;padding:16px 20px}
+.firma .marca{font-size:16pt}
+.firma .d{font-family:"IBM Plex Mono";font-size:8.5pt;color:#bdbdb6;text-align:right;line-height:1.6}
+.bajar{position:absolute;right:.75in;top:1.25in;display:inline-block;background:var(--mag);color:#fff;text-decoration:none;font-weight:700;font-size:10pt;padding:9px 16px;border-radius:8px}
+@media screen{
+  body{background:#1b1b1b}
+  .pag{margin:24px auto;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.35);height:auto;padding-bottom:.5in}
+  .portada{height:9in}
+  .pag:not(.portada) .pagpie{position:static;margin-top:18px}
+}
+@media screen and (max-width:860px){
+  body{font-size:15px}
+  .pag{width:auto;height:auto;margin:0;border-radius:0;padding:28px 20px 56px;box-shadow:none;border-bottom:1px solid #2a2a2a}
+  .portada{height:auto;min-height:auto;display:flex;flex-direction:column;gap:28px}
+  .portada .eti,.portada .centro,.portada .cliente,.portada .total,.portada .pie,.bajar{position:static}
+  .portada h1{font-size:40pt}
+  .portada .total{text-align:left}
+  .portada .pie{flex-direction:column;gap:4px;margin-top:auto}
+  .bajar{align-self:flex-start}
+  .dos,.pasos,.conds{grid-template-columns:1fr}
+  .cab{flex-direction:column;gap:4px}
+  .pagpie{position:static;margin-top:20px}
+}
+@media print{.bajar{display:none}}
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="pag portada">
+  <div class="marca">Top<span>Kreativa</span></div>
+  <div class="eti">Propuesta · 01-12-2026</div>
+  <div class="centro">
+    <div class="k">Personalización Spumash</div>
+    <h1>Etiqueta de<br><em>bolsas</em></h1>
+    <p class="bajada">Una etiqueta adhesiva por bolsa, impresa sola al embolsar, con el nombre del cliente, el N° de orden y el total de bolsas.</p>
+  </div>
+  <div class="cliente">
+    <div class="logo"><img src="/media/clientes/logo-lapancha.webp" alt="La Pancha Plancha"></div>
+    <div class="txt">Preparado para<b>La Pancha Plancha</b></div>
+  </div>
+  <div class="total">
+    <div class="l">Inversión con descuento</div>
+    <div class="n">$91.000 <small>+ IVA</small></div>
+  </div>
+  <a class="bajar" href="propuesta-etiqueta-bolsas-la-pancha.pdf" download>Descargar PDF ↓</a>
+  <div class="pie"><span>topkreativa.com</span><span>contacto@topkreativa.com</span><span>+56 9 3874 0153</span></div>
+</section>
+
+<!-- PÁGINA 2 -->
+<section class="pag">
+  <div class="cab"><div class="marca">Top<span>Kreativa</span></div><div class="mono">Etiqueta de bolsas · La Pancha Plancha</div></div>
+
+  <div class="sec">
+    <h2><span class="num">01</span>Qué se pide</h2>
+    <div class="dos">
+      <div>
+        <p>La Pancha Plancha le pega a cada bolsa una etiqueta adhesiva: las de papel se rompen en el auto. Hoy la app imprime etiquetas de hasta 80 mm; La Pancha usa una impresora de etiquetas y quiere imprimir desde Spumash en <b>10×10 cm</b> o <b>10×15 cm</b>.</p>
+        <p>La etiqueta lleva:</p>
+        <div class="chips">
+          <span class="chip"><b>1</b> Logo de La Pancha</span>
+          <span class="chip"><b>2</b> Nombre del cliente, grande y primero</span>
+          <span class="chip"><b>3</b> N° de orden (OT)</span>
+          <span class="chip"><b>4</b> Total de bolsas</span>
+          <span class="chip"><b>5</b> Web y WhatsApp</span>
+        </div>
+        <p style="margin-top:10px">Y sale <b>al embolsar</b>, con la cantidad de bolsas correcta.</p>
+        <div class="impresora"><b>Impresora de La Pancha · VidaBuena modelo 5</b>Térmica directa, 203 dpi, hasta 104 mm de ancho, USB, Bluetooth y red, controladores para Windows y Mac. Sirve para los dos tamaños.</div>
+      </div>
+      <div>
+        <div class="muestra">
+          <img src="/media/clientes/logo-lapancha.webp" alt="">
+          <div class="r"></div>
+          <div class="k">CLIENTE</div>
+          <div class="nom">María José<br>Fuenzalida</div>
+          <div class="k">N° DE ORDEN</div>
+          <div class="ot">32161</div>
+          <div class="bol"><span>TOTAL BOLSAS</span><b>x2</b></div>
+          <div class="pie"><span>lapanchaplancha.cl</span><span>WhatsApp +56 9 5377 8977</span></div>
+        </div>
+        <div class="leyenda">Referencia 10×10 cm · datos de ejemplo</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pagpie"><span>Top Kreativa · Spumash</span><span>2 / 4</span></div>
+</section>
+
+<!-- PÁGINA 3 -->
+<section class="pag">
+  <div class="cab"><div class="marca">Top<span>Kreativa</span></div><div class="mono">Etiqueta de bolsas · La Pancha Plancha</div></div>
+  <div class="sec">
+    <h2><span class="num">02</span>Qué haremos</h2>
+    <div class="pasos">
+      <div class="paso"><span class="n">01</span><h3>Diseño de la etiqueta</h3><p>En 10×10 y 10×15 cm, según el modelo de La Pancha: logo en blanco y negro para impresión térmica, nombre grande, N° de OT, total de bolsas, web y WhatsApp. Los nombres largos se ajustan solos.</p></div>
+      <div class="paso"><span class="n">02</span><h3>Impresión automática al embolsar</h3><p>Al registrar las bolsas, la app imprime <b>una etiqueta por bolsa</b>. En los tres lugares donde se embolsa: «Marcar como lista», Producción y Estación de embolsado.</p></div>
+      <div class="paso"><span class="n">03</span><h3>Botón para reimprimir</h3><p>«Etiqueta de bolsas» en la OT, para una bolsa extra o una etiqueta dañada.</p></div>
+      <div class="paso"><span class="n">04</span><h3>Configuración propia</h3><p>Tamaño y encendido/apagado en la configuración de La Pancha. No afecta a otras lavanderías.</p></div>
+      <div class="paso"><span class="n">05</span><h3>Prueba y publicación</h3><p>Primero en la lavandería de prueba, con revisión independiente; luego en la app de La Pancha.</p></div>
+      <div class="paso dest"><span class="n">06</span><h3>Parametrización por TeamViewer</h3><p>Nos conectamos al computador que imprime, configuramos el controlador (papel, márgenes, orientación) y probamos con una persona de La Pancha frente a la impresora hasta que salga bien.</p></div>
+    </div>
+  </div>
+  <div class="sec" style="margin-top:22px">
+    <h2><span class="num">03</span>Lo que necesitamos de La Pancha</h2>
+    <ul class="check">
+      <li><span class="c"></span><div><b>Computador desde el que se imprime</b> (Windows o Mac). Desde tablet o celular, la impresión del navegador no maneja bien este tamaño de papel.</div></li>
+      <li><span class="c"></span><div><b>Acceso por TeamViewer</b> y una sesión agendada, con una persona frente a la impresora durante las pruebas.</div></li>
+      <li><span class="c"></span><div><b>Tamaño elegido:</b> 10×10 o 10×15 cm (pueden quedar los dos y elegir después).</div></li>
+      <li><span class="c"></span><div><b>Número en la etiqueta:</b> el N° de OT de Spumash, y <b>una etiqueta por bolsa</b> (2 bolsas = 2 etiquetas).</div></li>
+    </ul>
+  </div>
+
+  <div class="pagpie"><span>Top Kreativa · Spumash</span><span>3 / 4</span></div>
+</section>
+
+<!-- PÁGINA 4 -->
+<section class="pag">
+  <div class="cab"><div class="marca">Top<span>Kreativa</span></div><div class="mono">Etiqueta de bolsas · La Pancha Plancha</div></div>
+  <div class="sec">
+    <h2><span class="num">04</span>Inversión</h2>
+    <table class="tabla">
+      <tr class="h"><td>Detalle</td><td>Valor</td></tr>
+      <tr><td>Desarrollo e implementación · 3 h × $35.000</td><td>$105.000</td></tr>
+      <tr><td>Parametrización de hardware por TeamViewer · 1 h × $35.000</td><td>$35.000</td></tr>
+      <tr class="sub"><td>Subtotal</td><td>$140.000</td></tr>
+      <tr class="desc"><td>Descuento clienta Top Kreativa · 35%</td><td>−$49.000</td></tr>
+      <tr class="tot"><td>Total neto</td><td>$91.000</td></tr>
+      <tr class="iva"><td>IVA 19%</td><td>$17.290</td></tr>
+      <tr class="iva"><td><b>Total con IVA</b></td><td><b>$108.290</b></td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <h2><span class="num">05</span>Plazo y condiciones</h2>
+    <div class="conds">
+      <div class="cond"><div class="t">Plazo</div><p>Desarrollo en 1 día hábil desde la aprobación. La parametrización se hace en la sesión por TeamViewer que agendemos.</p></div>
+      <div class="cond"><div class="t">Pago</div><p>Contra entrega, una vez probada la etiqueta con su impresora.</p></div>
+      <div class="cond si"><div class="t">✓ Incluye</div><p>Todos los ajustes necesarios para que esta etiqueta funcione bien: sus datos, diseño en los dos tamaños, impresión al embolsar, botón para reimprimir, configuración y pruebas en su impresora.</p></div>
+      <div class="cond no"><div class="t">✕ No incluye</div><p>La impresora, las etiquetas adhesivas ni la instalación de controladores en otros equipos.</p></div>
+      <div class="cond ad"><div class="t">+ Adicionales</div><p>Agregar elementos nuevos a la etiqueta (por ejemplo, un código QR u otros datos) o hacerla de otra forma que la descrita aquí se cotiza como adicional o en un presupuesto nuevo.</p></div>
+    </div>
+  </div>
+
+</section>
+</body>
+</html>
