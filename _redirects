@@ -22,9 +22,14 @@
 /spumash/jm-antofagasta  /  302!
 /spumash/jm-antofagasta/*  /  302!
 
-# WhatsApp a veces pega la puntuación al link (app: / app, / app.) → mandar a la app
-/spumash/lapanchaplancha/app:   /spumash/lapanchaplancha/app/   301!
-/spumash/lapanchaplancha/app,   /spumash/lapanchaplancha/app/   301!
-/spumash/lapanchaplancha/app.   /spumash/lapanchaplancha/app/   301!
-/spumash/app:                   /spumash/app/                   301!
-/spumash/app,                   /spumash/app/                   301!
+# 06-12-2026: apps de demo viejas (conectadas a spumash-demo) eliminadas; los enlaces antiguos llevan a la app real
+/spumash/lapanchaplancha/app   https://lapancha.spumash.app/   301!
+/spumash/lapanchaplancha/app/*   https://lapancha.spumash.app/   301!
+/spumash/lapanchaplancha/app:   https://lapancha.spumash.app/   301!
+/spumash/lapanchaplancha/app,   https://lapancha.spumash.app/   301!
+/spumash/lapanchaplancha/app.   https://lapancha.spumash.app/   301!
+/spumash/app   https://spumash.app/   301!
+/spumash/app/*   https://spumash.app/   301!
+/spumash/app:   https://spumash.app/   301!
+/spumash/app,   https://spumash.app/   301!
+/spumash/app.   https://spumash.app/   301!
