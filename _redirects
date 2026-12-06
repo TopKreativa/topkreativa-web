@@ -16,16 +16,15 @@
 /otoro/*  /  302!
 /tierradearboles  /  302!
 /tierradearboles/*  /  302!
-/spumash/jm-antofagasta  /  302!
-/spumash/jm-antofagasta/*  /  302!
 /spumash/punitaqui  /  302!
 /spumash/punitaqui/*  /  302!
+# 05-12-2026: JM Antofagasta eliminada del repo (archivos borrados); el enlace sigue llevando al inicio
+/spumash/jm-antofagasta  /  302!
+/spumash/jm-antofagasta/*  /  302!
 
 # WhatsApp a veces pega la puntuación al link (app: / app, / app.) → mandar a la app
 /spumash/lapanchaplancha/app:   /spumash/lapanchaplancha/app/   301!
 /spumash/lapanchaplancha/app,   /spumash/lapanchaplancha/app/   301!
 /spumash/lapanchaplancha/app.   /spumash/lapanchaplancha/app/   301!
-/spumash/jm-antofagasta/app:    /spumash/jm-antofagasta/app/    301!
-/spumash/jm-antofagasta/app,    /spumash/jm-antofagasta/app/    301!
 /spumash/app:                   /spumash/app/                   301!
 /spumash/app,                   /spumash/app/                   301!
