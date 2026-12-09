@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boucle — Prueba el look · Moda Circular Concón</title>
+<meta name="description" content="Prueba el look: piezas únicas de moda circular combinadas en looks completos. Tienda en Concón, V Región. Paga con Mercado Pago.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bouclechile.com/">
+<meta property="og:title" content="Boucle — Prueba el look · Moda Circular Concón">
+<meta property="og:description" content="20 looks armados con prendas únicas de segunda mano. Elige el look completo y paga con Mercado Pago.">
+<meta property="og:image" content="https://bouclechile.com/og-image.jpg">
+<meta property="og:locale" content="es_CL">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1502980391628566');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1502980391628566&ev=PageView&noscript=1"/></noscript>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1B18; --ivory:#F4EFE6; --paper:#FBF8F3; --stage:#DFDAD6; --stage2:#E8E4E0;
+  --gold:#B8975A; --sage:#7A9070; --mute:#7A6A5A; --line:#E2DACD; --soft:#A89A8A;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+
+/* HEADER */
+.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,4vw,48px);background:rgba(244,239,230,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(28,27,24,.06)}
+.brand{font-family:var(--serif);font-size:26px;letter-spacing:.32em;font-weight:400}
+.brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.38em;color:var(--mute);margin-top:-2px}
+.nav{display:flex;gap:28px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.nav a{color:var(--ink);text-decoration:none;opacity:.6;transition:opacity .3s}
+.nav a.on,.nav a:hover{opacity:1}
+.bag{position:relative;display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.bag i{position:absolute;top:-7px;right:-12px;min-width:18px;height:18px;border-radius:9px;background:var(--ink);color:var(--ivory);font-style:normal;font-size:10px;display:grid;place-items:center;letter-spacing:0;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.bag i.has{transform:scale(1)}
+.bag.bump i{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.45)}}
+
+/* LAYOUT */
+.wrap{padding:clamp(16px,3vw,40px) clamp(16px,4vw,48px) 60px;max-width:1500px;margin:0 auto}
+.studio{display:grid;grid-template-columns:minmax(0,1fr) 380px;border-radius:28px;overflow:hidden;background:var(--paper);box-shadow:0 40px 80px -40px rgba(28,27,24,.25),0 0 0 1px rgba(28,27,24,.05)}
+
+/* STAGE */
+.stage{position:relative;background:radial-gradient(120% 90% at 50% 40%,var(--stage2) 0%,var(--stage) 60%,#D6D0CB 100%);min-height:min(82vh,820px);overflow:hidden;perspective:1400px;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.head{position:absolute;z-index:6;left:clamp(20px,3vw,40px);top:clamp(20px,3vw,36px);pointer-events:none}
+.head h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.4vw,78px);line-height:.92;letter-spacing:-.01em}
+.head h1 em{font-style:italic;color:var(--mute)}
+.head p{margin-top:12px;font-size:13px;color:#5E5247;text-shadow:0 0 12px var(--stage2),0 0 4px var(--stage2);max-width:300px;line-height:1.55}
+.filters{position:absolute;z-index:6;right:clamp(20px,3vw,36px);top:clamp(22px,3vw,40px);display:flex;gap:6px;background:rgba(255,255,255,.5);padding:4px;border-radius:40px;backdrop-filter:blur(10px)}
+.filters button{padding:8px 16px;border-radius:30px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:background .35s,color .35s}
+.filters button.on{background:var(--ink);color:var(--ivory)}
+
+.ghostword{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-56%);font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(120px,19vw,300px);color:rgba(255,255,255,.42);white-space:nowrap;pointer-events:none;transition:opacity .5s,transform .9s cubic-bezier(.2,.8,.2,1);letter-spacing:-.02em}
+.ghostword.swap{opacity:0;transform:translate(-50%,-50%)}
+
+.rail{position:absolute;inset:0;z-index:3;transform-style:preserve-3d}
+.fig{position:absolute;left:50%;bottom:clamp(70px,9vh,96px);height:min(72vh,690px);aspect-ratio:800/1205;transform-origin:50% 100%;transition:transform 1s cubic-bezier(.2,.75,.15,1),filter .9s ease,opacity .9s ease;will-change:transform,filter,opacity;cursor:pointer}
+.fig img{width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 30px 30px rgba(40,30,20,.12))}
+.fig.c{cursor:grab}
+.fig .trail{position:absolute;inset:0;opacity:0;pointer-events:none}
+.fig .trail img{filter:blur(6px)}
+.fig.moving .trail{animation:trail .9s ease-out}
+@keyframes trail{0%{opacity:.55;transform:translateX(var(--tx,0))}100%{opacity:0;transform:translateX(0)}}
+.floor{position:absolute;left:50%;bottom:clamp(58px,8vh,84px);width:340px;height:46px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(40,30,20,.28),transparent);filter:blur(4px);z-index:2;pointer-events:none}
+.tag{position:absolute;z-index:5;left:50%;transform:translateX(-50%);bottom:clamp(64px,9vh,92px);display:none}
+
+/* hotspots */
+.dot{position:absolute;z-index:7;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 4px 14px rgba(0,0,0,.18);display:grid;place-items:center;font-size:10px;font-weight:500;opacity:0;transform:scale(.4);transition:opacity .4s,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.dot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(255,255,255,.9);animation:ping 2.4s infinite}
+@keyframes ping{0%{transform:scale(.7);opacity:1}100%{transform:scale(1.6);opacity:0}}
+.dot.show{opacity:1;transform:scale(1)}
+.dot.hl{background:var(--ink);color:var(--ivory)}
+
+/* bottom nav */
+.ctrl{position:absolute;z-index:6;left:clamp(20px,3vw,36px);right:clamp(20px,3vw,36px);bottom:22px;display:flex;align-items:center;gap:18px}
+.arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(28,27,24,.2);display:grid;place-items:center;transition:background .3s,color .3s,transform .3s;flex:none;background:rgba(255,255,255,.35)}
+.arrow:hover{background:var(--ink);color:var(--ivory)}
+.arrow:active{transform:scale(.92)}
+.track{flex:1;position:relative;height:30px;display:flex;align-items:flex-end;overflow-x:auto;scrollbar-width:none;gap:0}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:1 0 34px;text-align:left;font-size:10px;letter-spacing:.08em;color:var(--mute);padding-bottom:9px;position:relative;opacity:.6;transition:opacity .3s,color .3s}
+.track button::after{content:"";position:absolute;left:0;right:4px;bottom:0;height:1px;background:rgba(28,27,24,.18)}
+.track button.on{opacity:1;color:var(--ink);flex-basis:150px;font-weight:500;white-space:nowrap}
+.track button.on::after{height:2px;background:var(--ink)}
+.track button span{display:none}
+.track button.on span{display:inline;font-weight:300;color:var(--mute);margin-left:6px}
+.track button[hidden]{display:none}
+
+/* PANEL */
+.panel{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--paper);min-height:100%}
+.ph{display:flex;justify-content:space-between;align-items:baseline;padding:28px 26px 16px;border-bottom:1px solid var(--line)}
+.ph h2{font-family:var(--serif);font-weight:400;font-size:26px}
+.ph span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.items{flex:1;padding:8px 14px;overflow:auto}
+.item{display:grid;grid-template-columns:78px 1fr auto;gap:14px;align-items:center;padding:12px;border-radius:16px;transition:background .3s;opacity:0;transform:translateY(14px)}
+.item.in{animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.item:hover,.item.hl{background:var(--ivory)}
+.item .th{width:78px;height:90px;border-radius:12px;overflow:hidden;background:#fff;position:relative}
+.item .th img{width:100%;height:100%;object-fit:cover}
+.item .th b{position:absolute;top:5px;left:5px;width:18px;height:18px;border-radius:50%;background:var(--ink);color:var(--ivory);font-size:9px;font-weight:500;display:grid;place-items:center}
+.item .mk{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.item .nm{font-family:var(--serif);font-size:18px;line-height:1.15;margin:3px 0 5px}
+.item .pr{font-size:13px;font-weight:400}
+.item .pr small{color:var(--mute);font-weight:300;margin-left:8px;font-size:11px}
+.add{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:all .35s;font-size:18px;line-height:1}
+.add:hover{border-color:var(--ink);background:var(--ink);color:var(--ivory)}
+.add.done{background:var(--sage);border-color:var(--sage);color:#fff;transform:rotate(360deg)}
+.foot{padding:20px 26px 26px;border-top:1px solid var(--line);background:linear-gradient(180deg,var(--paper),var(--ivory))}
+.row{display:flex;justify-content:space-between;align-items:baseline}
+.row .l{font-family:var(--serif);font-size:20px}
+.row .l small{display:block;font-family:var(--sans);font-size:11px;color:var(--mute);margin-top:2px}
+.row .t{font-size:22px;font-weight:400}
+.uniq{margin:14px 0 16px;font-size:11.5px;color:var(--mute);display:flex;gap:8px;align-items:center;line-height:1.4}
+.uniq::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(184,151,90,.18)}
+.cta{width:100%;display:flex;justify-content:space-between;align-items:center;padding:17px 22px;border-radius:14px;background:var(--ink);color:var(--ivory);font-size:12px;letter-spacing:.18em;text-transform:uppercase;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.18) 50%,transparent 70%);transform:translateX(-100%);transition:transform .9s}
+.cta:hover::before{transform:translateX(100%)}
+.cta svg{transition:transform .4s}
+.cta:hover svg{transform:translateX(5px)}
+
+/* strip of all looks */
+.strip{margin-top:46px}
+.strip h3{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,44px);margin-bottom:6px}
+.strip h3 em{color:var(--mute)}
+.strip p{font-size:13px;color:var(--mute);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{border-radius:18px;overflow:hidden;background:var(--stage);position:relative;aspect-ratio:2/3;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.card{background:radial-gradient(90% 70% at 50% 45%,var(--stage2),var(--stage))}
+.card img{width:100%;height:100%;object-fit:contain;padding:10px 6px 30px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -20px rgba(28,27,24,.35)}
+.card:hover img{transform:scale(1.05)}
+.card span{position:absolute;left:12px;bottom:10px;right:12px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between}
+.card span b{font-family:var(--serif);font-size:16px;letter-spacing:0;text-transform:none;font-weight:400}
+.card.on{box-shadow:0 0 0 2px var(--ink)}
+
+/* DRAWER */
+.scrim{position:fixed;inset:0;background:rgba(28,27,24,.35);opacity:0;pointer-events:none;transition:opacity .4s;z-index:60}
+.drawer{position:fixed;overflow:hidden;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--paper);z-index:61;transform:translateX(100%);transition:transform .55s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .drawer{transform:none}
+.dh{padding:24px 26px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.dh h2{font-family:var(--serif);font-weight:400;font-size:28px}
+.dl{flex:1;overflow:auto;padding:10px 18px}
+.dl .item{opacity:1;transform:none;grid-template-columns:60px 1fr auto}
+.dl .item .th{width:60px;height:70px}
+.empty{padding:40px 10px;text-align:center;color:var(--mute);font-family:var(--serif);font-size:20px;font-style:italic}
+.rm{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--ink);color:var(--ivory);padding:12px 20px;border-radius:30px;font-size:13px;opacity:0;transition:all .45s cubic-bezier(.2,.8,.2,1);z-index:80;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.chk{display:grid;gap:8px;margin:14px 0 10px}
+.chk input:not([type=radio]){width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.chk input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.seg{display:grid;gap:6px;font-size:13px;color:var(--mute);margin:2px 0}
+.seg label{display:flex;gap:8px;align-items:center}
+#f-dir{display:grid;gap:8px}#f-dir[hidden]{display:none}#f-dir small{font-size:11.5px;color:var(--mute)}
+.err{font-size:12.5px;color:#8B3A3A;min-height:0}
+.cta.mp{background:#009EE3;margin-top:4px}
+.cta[disabled]{opacity:.6;pointer-events:none}
+.alt{display:block;text-align:center;font-size:12px;color:var(--mute);margin-top:6px;text-decoration:underline}
+.drawer .foot{overflow:auto;max-height:70vh}
+.banner{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:70;background:var(--ink);color:var(--ivory);padding:16px 22px;border-radius:16px;font-size:14px;max-width:min(92vw,520px);box-shadow:0 20px 40px -20px rgba(0,0,0,.5);display:flex;gap:14px;align-items:center}
+.banner b{font-family:var(--serif);font-size:20px;font-weight:400}
+.banner button{color:var(--ivory);opacity:.7;font-size:18px}
+@media (max-width:980px){
+  .studio{grid-template-columns:1fr}
+  .panel{border-left:0;border-top:1px solid var(--line)}
+  .stage{min-height:640px}
+  .fig{height:min(62vh,520px)}
+  .nav{display:none}
+}
+@media (max-width:560px){
+  .head h1{font-size:44px}
+  .head p{display:none}
+  .filters{top:auto;bottom:84px;right:50%;transform:translateX(50%)}
+  .stage{min-height:600px}
+  .fig{height:440px;bottom:130px}
+  .floor{bottom:118px}
+  .track button.on{flex-basis:110px}
+  .ghostword{font-size:110px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">BOUCLE<small>MODA CIRCULAR · CONCÓN</small></div>
+  <nav class="nav"><a class="on" href="/">Looks</a><a href='/tienda'>Tienda completa</a><a href="https://instagram.com/bouclechile">Instagram</a></nav>
+  <button class="bag" id="bagBtn" aria-label="Abrir bolsa">Bolsa<i id="bagN">0</i></button>
+</header>
+
+<main class="wrap">
+  <section class="studio">
+    <div class="stage" id="stage">
+      <div class="ghostword" id="ghost"></div>
+      <div class="head">
+        <h1>Prueba<br><em>el look.</em></h1>
+        <p>Piezas únicas de segunda mano, combinadas en looks completos. Desliza o toca a una persona para ver lo que lleva.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="on" data-g="all">Todos</button><button data-g="mujer">Mujer</button><button data-g="hombre">Hombre</button>
+      </div>
+      <div class="floor"></div>
+      <div class="rail" id="rail"></div>
+      <div class="ctrl">
+        <button class="arrow" id="prev" aria-label="Look anterior"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 3 5 8l5 5"/></svg></button>
+        <div class="track" id="track"></div>
+        <button class="arrow" id="next" aria-label="Look siguiente"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
+    </div>
+
+    <aside class="panel">
+      <div class="ph"><h2>En este look</h2><span id="cnt">3 piezas</span></div>
+      <div class="items" id="items"></div>
+      <div class="foot">
+        <div class="row"><div class="l">Completa el look<small id="lookName"></small></div><div class="t" id="total">$0</div></div>
+        <div class="uniq">Cada pieza es única: hay solo una disponible. Si te gusta, no la dejes pasar.</div>
+        <button class="cta" id="addAll"><span>Agregar look completo</span><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 6h16M11 1l5 5-5 5"/></svg></button>
+      </div>
+    </aside>
+  </section>
+
+  <section class="strip">
+    <h3>Los 20 looks <em>de la temporada</em></h3>
+    <p>Toca cualquiera para probártelo arriba.</p>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" aria-label="Bolsa">
+  <div class="dh"><h2>Tu bolsa</h2><button class="rm" id="close">Cerrar</button></div>
+  <div class="dl" id="dl"></div>
+  <div class="foot">
+    <div class="row"><div class="l">Total</div><div class="t" id="dtot">$0</div></div>
+    <form id="chk" class="chk" novalidate>
+      <input id="f-nm" placeholder="Nombre y apellido" autocomplete="name" required>
+      <input id="f-ph" placeholder="Teléfono (+56 9...)" type="tel" autocomplete="tel" required>
+      <input id="f-em" placeholder="Email (para tu comprobante)" type="email" autocomplete="email">
+      <div class="seg"><label><input type="radio" name="ent" value="retiro" checked> Retiro en tienda, Concón</label><label><input type="radio" name="ent" value="envio"> Envío a domicilio</label></div>
+      <div id="f-dir" hidden><input id="f-ad" placeholder="Dirección" autocomplete="street-address"><input id="f-ci" placeholder="Comuna" autocomplete="address-level2"><small>El costo del envío se coordina por WhatsApp.</small></div>
+      <div class="err" id="f-err"></div>
+      <button class="cta mp" id="payMP" type="submit"><span>Pagar con Mercado Pago</span><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 6h16M11 1l5 5-5 5"/></svg></button>
+    </form>
+    <a class="alt" id="wsp" target="_blank" rel="noopener" href="https://wa.me/56930845467">o pídelo por WhatsApp</a>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+const LOOKS = [{"n":1,"nombre":"Blanco Invierno","g":"mujer","img":"looks/l/01.webp","items":[{"id":"97981b7f-e705-4964-ab42-f37421fc7454","sku":"BOU-RMU-118","nombre":"Parka Técnica Blanca Zerebris","marca":"Zerebris","talla":"M","precio":30000,"img":"looks/p/BOU-RMU-118.webp"},{"id":"d50bddc5-d642-44d7-b8ba-4127ef55af3f","sku":"BOU-RMU-038","nombre":"Jeans Beige Pálido","marca":"Wrangler Twenty X","talla":"38","precio":15000,"img":"looks/p/BOU-RMU-038.webp"},{"id":"ebdedaf2-7b3b-45ea-bd78-a414403797d4","sku":"BOU-CAL-030","nombre":"Botín Western Blanco","marca":"S/M","talla":"38","precio":20000,"img":"looks/p/BOU-CAL-030.webp"}]},{"n":2,"nombre":"Borrego Verde","g":"mujer","img":"looks/l/02.webp","items":[{"id":"f68e7530-ecc0-4b8c-bb65-fd862f4026b6","sku":"BOU-RMU-117","nombre":"Chaqueta Borrego Verde Foster","marca":"Foster & Coates","talla":"M","precio":25000,"img":"looks/p/BOU-RMU-117.webp"},{"id":"7291add3-5cec-4267-b295-8130059237db","sku":"BOU-RMU-043","nombre":"Jeans Negros Rotos Levi's","marca":"Levi's","talla":"40","precio":15000,"img":"looks/p/BOU-RMU-043.webp"},{"id":"2acb7d16-fa33-490a-bab2-6f603115addb","sku":"BOU-CAL-011","nombre":"Botas Tommy Hilfiger Tres Hebillas","marca":"Tommy Hilfiger","talla":"39","precio":25000,"img":"looks/p/BOU-CAL-011.webp"}]},{"n":3,"nombre":"Tartán Rock","g":"mujer","img":"looks/l/03.webp","items":[{"id":"20b8c56c-2e87-49c9-a90e-0ef2f7567401","sku":"BOU-RMU-113","nombre":"Chaqueta Quilted Tartan","marca":"S/M","talla":"M","precio":17000,"img":"looks/p/BOU-RMU-113.webp"},{"id":"2391897b-8d74-4ad6-8579-88fd5e694936","sku":"BOU-RMU-045","nombre":"Jeans Negros Skinny Levi's","marca":"Levi's","talla":"38","precio":15000,"img":"looks/p/BOU-RMU-045.webp"},{"id":"72872ee0-784d-4b00-a42f-57ba6c96973e","sku":"BOU-CAL-012","nombre":"Botines Quilted Negro Studs","marca":"CATWALK","talla":"38.5","precio":18000,"img":"looks/p/BOU-CAL-012.webp"}]},{"n":4,"nombre":"Utility Negro","g":"mujer","img":"looks/l/04.webp","items":[{"id":"1e6f2851-26fc-4ab6-b16a-6e9729c79231","sku":"BOU-RMU-075","nombre":"Overol Cargo Negro","marca":"Gnomo","talla":"M","precio":18000,"img":"looks/p/BOU-RMU-075.webp"},{"id":"52ee4cd9-7790-434b-9d27-e3a47a7e3264","sku":"BOU-CAL-002","nombre":"Botín Biker Croco Negro","marca":"Superstar","talla":"38","precio":18000,"img":"looks/p/BOU-CAL-002.webp"}]},{"n":5,"nombre":"Camel Teddy","g":"mujer","img":"looks/l/05.webp","items":[{"id":"522d1cd8-282a-4cd6-96c6-e93d4d7ca396","sku":"BOU-RMU-036","nombre":"Abrigo Teddy Bear Camel Barbados","marca":"BARBADOS","talla":"M","precio":10000,"img":"looks/p/BOU-RMU-036.webp"},{"id":"22eadd09-c94c-4d50-8388-7821e2ee598d","sku":"BOU-RMU-051","nombre":"Polera Cuello Alto Café Jones New York","marca":"Jones New York","talla":"L","precio":4000,"img":"looks/p/BOU-RMU-051.webp"},{"id":"7f98217c-d166-43fc-950b-c55bdd83b94a","sku":"BOU-RMU-048","nombre":"Jeans Mom Azul Vintage Mujer","marca":"Collusion","talla":"44","precio":15000,"img":"looks/p/BOU-RMU-048.webp"},{"id":"93d0b981-49b1-4742-ac20-bb8af481305f","sku":"BOU-CAL-026","nombre":"Botines Gamuza Camel Taco","marca":"ZARA BASIC COLLECTION","talla":"35/36","precio":20000,"img":"looks/p/BOU-CAL-026.webp"}]},{"n":6,"nombre":"Western Gris","g":"mujer","img":"looks/l/06.webp","items":[{"id":"7d0a2db5-b73b-470a-869c-64820eef49fb","sku":"BOU-RMU-071","nombre":"Blazer Lana Gris Espiga Herman Kay","marca":"HERMAN KAY","talla":"M/L","precio":10000,"img":"looks/p/BOU-RMU-071.webp"},{"id":"2dbef064-5ce6-4461-82a0-2e7eb3fef918","sku":"BOU-RMU-044","nombre":"Jeans Blancos Studs Tiro Alto","marca":"MNL","talla":"40","precio":10000,"img":"looks/p/BOU-RMU-044.webp"},{"id":"ecdc1ae1-620b-4097-9926-76f48ef19907","sku":"BOU-CAL-029","nombre":"Bota Cowboy Marfil","marca":"S/M","talla":"38","precio":20000,"img":"looks/p/BOU-CAL-029.webp"}]},{"n":7,"nombre":"Tweed Parisino","g":"mujer","img":"looks/l/07.webp","items":[{"id":"390e9558-0091-484b-8277-02637b11c1e4","sku":"BOU-RMU-009","nombre":"Abrigo Tweed Negro Blanco Piel","marca":"O3322","talla":"M","precio":12000,"img":"looks/p/BOU-RMU-009.webp"},{"id":"fed87b5e-7ffe-4681-b675-5101e313ea11","sku":"BOU-RMU-035","nombre":"Top Peplum Negro Manga Larga J.Crew","marca":"J.Crew","talla":"XS","precio":5000,"img":"looks/p/BOU-RMU-035.webp"},{"id":"59c73907-3450-40eb-a432-7dd320179c22","sku":"BOU-RMU-039","nombre":"Jeans Skinny Azul Oscuro Levi's","marca":"Levi's","talla":"40","precio":15000,"img":"looks/p/BOU-RMU-039.webp"},{"id":"c37f7a64-acbc-4f16-af8d-3b4f8d29499b","sku":"BOU-CAL-022","nombre":"Botín Negro Gamuza Hebilla Chain","marca":"Sin marca","talla":"40","precio":15000,"img":"looks/p/BOU-CAL-022.webp"}]},{"n":8,"nombre":"Salvia","g":"mujer","img":"looks/l/08.webp","items":[{"id":"cce43be1-7c02-4c8f-a347-7f31a3cc12f6","sku":"BOU-RMU-080","nombre":"Parka Verde Salvia Cuello Peluche","marca":"Fabiani","talla":"M","precio":15000,"img":"looks/p/BOU-RMU-080.webp"},{"id":"99ec057c-3166-4403-9181-d3d28370cb94","sku":"BOU-RMU-040","nombre":"Jeans Slim Celeste Denizen Levi's","marca":"Denizen by Levi's","talla":"40/42","precio":15000,"img":"looks/p/BOU-RMU-040.webp"},{"id":"eca35ea5-ba0c-4e5f-84cd-03f96694ff89","sku":"BOU-CAL-028","nombre":"Bototo Gamuza Gris","marca":"S/M","talla":"38","precio":16000,"img":"looks/p/BOU-CAL-028.webp"}]},{"n":9,"nombre":"Bohemia","g":"mujer","img":"looks/l/09.webp","items":[{"id":"36ab1246-c9de-4133-84f9-0a73c75a7b5a","sku":"BOU-RMU-055","nombre":"Curta Vestido Brocado Vino Dorado","marca":"S M","talla":"M","precio":7000,"img":"looks/p/BOU-RMU-055.webp"},{"id":"9a89f448-be7c-4187-b71c-79ab18a2b2e3","sku":"BOU-RMU-042","nombre":"Jeans Gris Claro Straight H & M","marca":"H & M LOOSE AMPLE","talla":"40","precio":15000,"img":"looks/p/BOU-RMU-042.webp"},{"id":"3de46e6f-b94a-4e00-94e4-49ad1d564c0b","sku":"BOU-CAL-007","nombre":"Botín Taco Cuero Café","marca":"Bata Paris","talla":"38","precio":18000,"img":"looks/p/BOU-CAL-007.webp"}]},{"n":10,"nombre":"Champagne","g":"mujer","img":"looks/l/10.webp","items":[{"id":"aed9e96d-beb0-4736-a554-d5638df3773b","sku":"BOU-RMU-021","nombre":"Plumón Largo Champagne Metálico","marca":"GEYSER","talla":"L /48","precio":10000,"img":"looks/p/BOU-RMU-021.webp"},{"id":"d7b484e2-f26c-45b6-b24a-d19b4a3bb966","sku":"BOU-RMU-046","nombre":"Jeans Grises Denizen Levi's","marca":"Denizen by Levi's","talla":"38","precio":15000,"img":"looks/p/BOU-RMU-046.webp"},{"id":"890e593c-485b-4baa-a6c0-4ff4db103d86","sku":"BOU-CAL-015","nombre":"Botas Marc O'Polo Gris","marca":"Marc O'Polo","talla":"38,5","precio":18000,"img":"looks/p/BOU-CAL-015.webp"}]},{"n":11,"nombre":"Coral Urbano","g":"mujer","img":"looks/l/11.webp","items":[{"id":"80aa09be-ac22-4fcb-b5e1-1cd5842a97cc","sku":"BOU-RMU-086","nombre":"Sweater Tejido Coral Cuello Tortuga","marca":"Aussie","talla":"L","precio":7000,"img":"looks/p/BOU-RMU-086.webp"},{"id":"61a6312f-fc66-491e-87a1-86cdc3b446f7","sku":"BOU-RMU-077","nombre":"Pantalón Cargo Wide Leg Gris","marca":"Zara","talla":"S","precio":10000,"img":"looks/p/BOU-RMU-077.webp"},{"id":"36430551-a06e-4856-9ebc-b7f89f3ee8b3","sku":"BOU-CAL-006","nombre":"Zapatilla Plataforma Gris Polar","marca":"Billi bi SPORT","talla":"39","precio":15000,"img":"looks/p/BOU-CAL-006.webp"}]},{"n":12,"nombre":"Navy Croco","g":"mujer","img":"looks/l/12.webp","items":[{"id":"fbff7a2d-4b77-49bf-976b-f4d269d33888","sku":"BOU-RMU-002","nombre":"Chaqueta Boucle ONLY Azul Navy","marca":"ONLY","talla":"L","precio":10000,"img":"looks/p/BOU-RMU-002.webp"},{"id":"6765c8c2-5d2e-45ef-8ccf-a321317d0599","sku":"BOU-RMU-047","nombre":"Jeans Azules Rotos Ankle Mujer","marca":"LEVIS","talla":"40","precio":15000,"img":"looks/p/BOU-RMU-047.webp"},{"id":"e42649f5-96db-4aa9-9d27-9d85a50464d8","sku":"BOU-CAL-005","nombre":"Botín Croco Azul Navy","marca":"ARGENTINIAN SHOES","talla":"39","precio":19000,"img":"looks/p/BOU-CAL-005.webp"}]},{"n":13,"nombre":"Gris Clásico","g":"mujer","img":"looks/l/13.webp","items":[{"id":"5b3a68e4-0f6e-4911-966a-2fc06b3da6a0","sku":"BOU-RMU-081","nombre":"Abrigo Gris Doble Botonadura","marca":"H&M","talla":"M","precio":12000,"img":"looks/p/BOU-RMU-081.webp"},{"id":"4ac59d3f-f238-4671-8f6c-b2c496003b63","sku":"BOU-RMU-089","nombre":"Poleron Negro GAP Logo Plateado","marca":"GAP","talla":"M","precio":6000,"img":"looks/p/BOU-RMU-089.webp"},{"id":"a4f0cb05-2400-47e0-a259-793460cca78d","sku":"BOU-RMU-041","nombre":"Jeans Mom Azul Claro Index","marca":"INDEX","talla":"40","precio":13000,"img":"looks/p/BOU-RMU-041.webp"},{"id":"974ce672-3adb-43a7-b171-333d29cec47e","sku":"BOU-CAL-020","nombre":"Botín Gamuza Taupe Taco Bloque","marca":"Balada","talla":"37","precio":15000,"img":"looks/p/BOU-CAL-020.webp"}]},{"n":14,"nombre":"Noche Brillante","g":"hombre","img":"looks/l/14.webp","items":[{"id":"f60c33d2-caae-472d-9ea8-6ff687747277","sku":"BOU-RHO-032","nombre":"Plumón Negro Brillante Dapper","marca":"Dapper Monclear","talla":"M","precio":70000,"img":"looks/p/BOU-RHO-032.webp"},{"id":"faaa1a0a-cd1e-4bbd-981f-a74f6bd795c4","sku":"BOU-RHO-045","nombre":"Jeans Grises Slim Zara Man","marca":"Zara Man","talla":"38","precio":15000,"img":"looks/p/BOU-RHO-045.webp"}]},{"n":15,"nombre":"Explorador","g":"hombre","img":"looks/l/15.webp","items":[{"id":"8b2fa128-fef6-4509-b34a-22af8a786801","sku":"BOU-RHO-046","nombre":"Sweater Cuello Zip Verde Sage","marca":"Stoked","talla":"S /M","precio":10000,"img":"looks/p/BOU-RHO-046.webp"},{"id":"f959ddbf-a686-41d1-85ca-02a9913ae714","sku":"BOU-RHO-017","nombre":"Pantalón Cargo Columbia Beige","marca":"Columbia","talla":"48","precio":30000,"img":"looks/p/BOU-RHO-017.webp"}]},{"n":16,"nombre":"Clásico Azul","g":"hombre","img":"looks/l/16.webp","items":[{"id":"e19d608f-4a0e-4b4b-bb13-a40dfe2bd50f","sku":"BOU-RHO-015","nombre":"Camisa Lauren Ralph Lauren Azul","marca":"Lauren Ralph Lauren","talla":"L","precio":20000,"img":"looks/p/BOU-RHO-015.webp"},{"id":"0ab8cbcb-b5d1-48a1-a23a-c3cc571f244f","sku":"BOU-RHO-044","nombre":"Jeans Azules Vintage Rectos Levi's","marca":"Levi's","talla":"38","precio":15000,"img":"looks/p/BOU-RHO-044.webp"}]},{"n":17,"nombre":"Verano Costero","g":"hombre","img":"looks/l/17.webp","items":[{"id":"92541dee-41c6-4df5-bf0c-17bb8dbf449f","sku":"BOU-RHO-027","nombre":"Camisa Hawaiana Cangrejo Rockford","marca":"Rockford","talla":"L","precio":20000,"img":"looks/p/BOU-RHO-027.webp"},{"id":"a3007b4e-574f-4c9d-8a68-281fcb839efc","sku":"BOU-RHO-043","nombre":"Jeans Carpenter Azul Wrangler","marca":"Wrangler","talla":"46","precio":15000,"img":"looks/p/BOU-RHO-043.webp"}]},{"n":18,"nombre":"Militar","g":"hombre","img":"looks/l/18.webp","items":[{"id":"89e52046-13d6-458b-9d7a-0f42c1c358c5","sku":"BOU-RHO-040","nombre":"Abrigo Doble Capa Verde Oliva","marca":"MSHLL GIRL","talla":"M","precio":15000,"img":"looks/p/BOU-RHO-040.webp"},{"id":"7d5cfbdc-3564-4b49-90fc-7ee960289d59","sku":"BOU-RHO-012","nombre":"Sweater Cuello Alto Azul Navy","marca":"S' Oliver","talla":"XL","precio":5000,"img":"looks/p/BOU-RHO-012.webp"},{"id":"ff804652-10b3-42ca-8c69-4e509e0f0f53","sku":"BOU-RHO-042","nombre":"Jeans Rectos Azul Medio Vintage","marca":"IN EXTENSO","talla":"48","precio":15000,"img":"looks/p/BOU-RHO-042.webp"}]},{"n":19,"nombre":"Cuadros y Ladrillo","g":"hombre","img":"looks/l/19.webp","items":[{"id":"6964830e-90ad-4bda-9879-442706af86bf","sku":"BOU-RHO-005","nombre":"Chaqueta Militar Cuadro Príncipe","marca":"Marc Ecko","talla":"M","precio":15000,"img":"looks/p/BOU-RHO-005.webp"},{"id":"0917b179-9e48-4531-a5eb-1e25f27bf977","sku":"BOU-RHO-041","nombre":"Sweater Cuello V Terracota Kenneth Cole","marca":"Kenneth Cole","talla":"M","precio":6000,"img":"looks/p/BOU-RHO-041.webp"},{"id":"faaa1a0a-cd1e-4bbd-981f-a74f6bd795c4","sku":"BOU-RHO-045","nombre":"Jeans Grises Slim Zara Man","marca":"Zara Man","talla":"38","precio":15000,"img":"looks/p/BOU-RHO-045.webp"}]},{"n":20,"nombre":"Azul Invierno","g":"hombre","img":"looks/l/20.webp","items":[{"id":"9c79802e-3a2a-4b61-ba44-52e16865b418","sku":"BOU-RHO-055","nombre":"Parka Azul Marino H&M Capucha Peluda","marca":"H&M","talla":"L","precio":20000,"img":"looks/p/BOU-RHO-055.webp"},{"id":"06e0b1e9-2022-47d9-90a4-2597bc5bd08d","sku":"BOU-RHO-022","nombre":"Hoodie Gris Geométrico","marca":"Maui and Sons","talla":"M","precio":5000,"img":"looks/p/BOU-RHO-022.webp"},{"id":"0ab8cbcb-b5d1-48a1-a23a-c3cc571f244f","sku":"BOU-RHO-044","nombre":"Jeans Azules Vintage Rectos Levi's","marca":"Levi's","talla":"38","precio":15000,"img":"looks/p/BOU-RHO-044.webp"}]}];
+// Hotspot positions (% of figure) per garment slot: top/outer, mid, bottom, shoes
+const SLOTS = {4:[[50,30],[50,42],[50,66],[50,93]],3:[[50,32],[50,64],[50,93]],2:[[50,34],[50,80]]};
+
+const $ = s => document.querySelector(s);
+const fmt = n => '$' + (n||0).toLocaleString('es-CL');
+let list = LOOKS.slice(), cur = 0, gFilter = 'all';
+
+// cart — same format/key as bouclechile.com
+let cart = [];
+try { cart = JSON.parse(localStorage.getItem('bc6') || '[]'); } catch(e) {}
+function saveCart(){ try { localStorage.setItem('bc6', JSON.stringify(cart)); } catch(e) {} renderCart(); }
+
+const rail = $('#rail'), track = $('#track');
+function build(){
+  rail.innerHTML = ''; track.innerHTML = '';
+  list.forEach((l,i)=>{
+    const f = document.createElement('div');
+    f.className = 'fig'; f.dataset.i = i;
+    f.innerHTML = `<div class="trail"><img src="${l.img}" alt=""></div><img src="${l.img}" alt="Look ${l.nombre}" draggable="false">`;
+    f.addEventListener('click',()=>{ if(i!==cur) go(i); });
+    rail.appendChild(f);
+    const b = document.createElement('button');
+    b.innerHTML = `${String(l.n).padStart(2,'0')}<span>${l.nombre}</span>`;
+    b.onclick = ()=>go(i);
+    track.appendChild(b);
+  });
+  // hotspots container
+  for(let k=0;k<4;k++){ const d=document.createElement('div'); d.className='dot'; d.textContent=k+1; d.dataset.k=k; rail.appendChild(d);
+    d.addEventListener('mouseenter',()=>hl(k,true)); d.addEventListener('mouseleave',()=>hl(k,false)); }
+}
+function hl(k,on){ document.querySelectorAll('.item')[k]?.classList.toggle('hl',on); document.querySelectorAll('.dot')[k]?.classList.toggle('hl',on); }
+
+let tilt = 0;
+function layout(dir=0,dots=true){
+  const W = $('#stage').clientWidth, mobile = W < 560;
+  const gap = mobile ? W*0.34 : Math.min(W*0.2, 230);
+  rail.querySelectorAll('.fig').forEach(f=>{
+    const i = +f.dataset.i, o = i - cur, a = Math.abs(o);
+    let s = 1 - Math.min(a,3)*0.11, x = o*gap + Math.sign(o)*(a>0?gap*0.12:0), z = -a*120;
+    const ry = o*-7 + tilt*(a===0?1:.5);
+    f.style.transform = `translateX(calc(-50% + ${x}px)) translateZ(${z}px) rotateY(${ry}deg) scale(${s})`;
+    f.style.filter = a===0 ? 'none' : `blur(${Math.min(a,3)*2.6}px) saturate(${1-a*.18})`;
+    f.style.opacity = a===0 ? 1 : a===1 ? .78 : a===2 ? .42 : a===3 ? .16 : 0;
+    f.style.zIndex = 10 - a;
+    f.style.pointerEvents = a>3 ? 'none' : 'auto';
+    f.classList.toggle('c', a===0);
+    if(dir && a<=3){ f.style.setProperty('--tx', (dir*40)+'px'); f.classList.remove('moving'); void f.offsetWidth; f.classList.add('moving'); }
+  });
+  if(dots) placeDots();
+}
+function placeDots(){
+  const dots = rail.querySelectorAll('.dot'), l = list[cur], c = rail.querySelector(`.fig[data-i="${cur}"]`);
+  dots.forEach(d=>d.classList.remove('show'));
+  if(!c) return;
+  const sr = $('#stage').getBoundingClientRect();
+  const h = c.offsetHeight, w = c.offsetWidth;
+  const left = sr.width/2 - w/2, top = c.offsetTop;
+  const pos = SLOTS[l.items.length] || SLOTS[3];
+  setTimeout(()=>{
+    l.items.forEach((it,k)=>{ const d=dots[k]; if(!d) return;
+      const p = pos[k]; const off = k%2 ? -1 : 1;
+      d.style.left = (left + w*p[0]/100 + off*w*0.2) + 'px';
+      d.style.top = (top + h*p[1]/100) + 'px';
+      setTimeout(()=>d.classList.add('show'), 120*k);
+    });
+  }, 650);
+}
+
+function go(i, from){
+  const n = list.length; i = (i+n)%n;
+  const dir = from!=null ? from : Math.sign(i-cur);
+  cur = i; layout(dir); panel(); markTrack();
+  const g = $('#ghost'); g.classList.add('swap');
+  setTimeout(()=>{ g.textContent = list[cur].nombre.split(' ')[0]; g.classList.remove('swap'); }, 300);
+}
+function markTrack(){
+  [...track.children].forEach((b,i)=>b.classList.toggle('on',i===cur));
+  track.children[cur]?.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on', +c.dataset.n===list[cur].n));
+}
+function panel(){
+  const l = list[cur], box = $('#items');
+  $('#cnt').textContent = l.items.length + ' piezas';
+  $('#lookName').textContent = `Look ${String(l.n).padStart(2,'0')} · ${l.nombre}`;
+  $('#total').textContent = fmt(l.items.reduce((a,b)=>a+b.precio,0));
+  box.innerHTML = l.items.map((it,k)=>`
+    <div class="item" style="animation-delay:${.08*k+.1}s" onmouseenter="hl(${k},true)" onmouseleave="hl(${k},false)">
+      <div class="th"><img src="${it.img}" alt="${it.nombre}"><b>${k+1}</b></div>
+      <div><div class="mk">${it.marca && !/^(s\/?m|s m|sin marca.*)$/i.test(it.marca) ? it.marca : 'Boucle'}</div>
+      <div class="nm">${it.nombre}</div><div class="pr">${fmt(it.precio)}<small>Talla ${it.talla}</small></div></div>
+      <button class="add ${inCart(it.id)?'done':''}" data-id="${it.id}" aria-label="Agregar ${it.nombre}">${inCart(it.id)?'✓':'+'}</button>
+    </div>`).join('');
+  requestAnimationFrame(()=>box.querySelectorAll('.item').forEach(e=>e.classList.add('in')));
+  box.querySelectorAll('.add').forEach(b=>b.onclick=()=>{ const it=l.items.find(x=>x.id===b.dataset.id); add(it) && (b.classList.add('done'), b.textContent='✓'); });
+}
+const inCart = id => cart.some(c=>c.id===id);
+function add(it, quiet){
+  if(inCart(it.id)){ if(!quiet) toast('Ya está en tu bolsa'); return false; }
+  cart.push({id:it.id,qty:1,nombre:it.nombre,sku:it.sku,precio:it.precio,img:it.img});
+  saveCart(); if(!quiet) toast('✓ Agregado a tu bolsa');
+  try{ if(typeof fbq==='function') fbq('track','AddToCart',{content_ids:[it.sku],content_name:it.nombre,content_type:'product',value:it.precio,currency:'CLP'}); }catch(_){}
+  const bb=$('#bagBtn'); bb.classList.remove('bump'); void bb.offsetWidth; bb.classList.add('bump');
+  return true;
+}
+$('#addAll').onclick = ()=>{ const l=list[cur]; let k=0; l.items.forEach(it=>{ if(add(it,true)) k++; }); panel(); toast(k ? `✓ Look ${l.nombre} en tu bolsa` : 'Ese look ya está en tu bolsa'); };
+
+function renderCart(){
+  const n = cart.length, i = $('#bagN'); i.textContent = n; i.classList.toggle('has', n>0);
+  $('#dl').innerHTML = n ? cart.map(c=>`<div class="item"><div class="th">${c.img?`<img src="${c.img}" alt="">`:''}</div><div><div class="mk">${c.sku}</div><div class="nm">${c.nombre}</div><div class="pr">${fmt(c.precio)}</div></div><button class="rm" data-id="${c.id}">Quitar</button></div>`).join('') : '<div class="empty">Tu bolsa está vacía.<br>Elige un look y agrégalo.</div>';
+  $('#dl').querySelectorAll('.rm').forEach(b=>b.onclick=()=>{ cart=cart.filter(c=>c.id!==b.dataset.id); saveCart(); panel(); });
+  wspHref();
+  $('#dtot').textContent = fmt(cart.reduce((a,c)=>a+c.precio*(c.qty||1),0));
+}
+$('#bagBtn').onclick = ()=>document.body.classList.add('open');
+$('#close').onclick = $('#scrim').onclick = ()=>document.body.classList.remove('open');
+$('#wsp').onclick = e=>{ if(!cart.length){ e.preventDefault(); toast('Tu bolsa está vacía'); } };
+function wspHref(){ const t = 'Hola Boucle! Quiero estas piezas:\n' + cart.map(c=>`• ${c.sku} — ${c.nombre} (${fmt(c.precio)})`).join('\n') + `\nTotal: ${fmt(cart.reduce((a,c)=>a+c.precio,0))}`; $('#wsp').href='https://wa.me/56930845467?text='+encodeURIComponent(t); }
+const PAGO = 'https://eprqklkltrevtrvfhcnt.supabase.co/functions/v1/boucle-pago';
+document.querySelectorAll('input[name=ent]').forEach(r=>r.onchange=()=>{ $('#f-dir').hidden = document.querySelector('input[name=ent]:checked').value!=='envio'; });
+$('#chk').onsubmit = async e=>{
+  e.preventDefault();
+  const err=$('#f-err'); err.textContent='';
+  if(!cart.length){ err.textContent='Tu bolsa está vacía.'; return; }
+  const body={ items:cart.map(c=>({id:c.id})), nombre:$('#f-nm').value.trim(), telefono:$('#f-ph').value.trim(), email:$('#f-em').value.trim(),
+    tipo_entrega:document.querySelector('input[name=ent]:checked').value, direccion:$('#f-ad').value.trim(), ciudad:$('#f-ci').value.trim(), origen:'looks' };
+  if(!body.nombre||!body.telefono){ err.textContent='Escribe tu nombre y teléfono.'; return; }
+  if(body.tipo_entrega==='envio'&&(!body.direccion||!body.ciudad)){ err.textContent='Escribe la dirección y la comuna.'; return; }
+  const btn=$('#payMP'); btn.disabled=true; btn.querySelector('span').textContent='Abriendo Mercado Pago…';
+  try{
+    const r=await fetch(PAGO+'/crear',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
+    const d=await r.json();
+    if(d.link){ try{ if(typeof fbq==='function') fbq('track','InitiateCheckout',{value:d.total,currency:'CLP',num_items:cart.length}); }catch(_){}
+      location.href=d.link; return; }
+    if(d.no_disponibles){ cart=cart.filter(c=>!d.no_disponibles.includes(c.id)); saveCart(); panel(); err.textContent='Alguien se nos adelantó: quitamos de tu bolsa las piezas que ya no están. Revisa y vuelve a pagar.'; }
+    else err.textContent=d.error||'No se pudo abrir el pago. Intenta de nuevo.';
+  }catch(_){ err.textContent='Sin conexión con el pago. Intenta de nuevo o pide por WhatsApp.'; }
+  btn.disabled=false; btn.querySelector('span').textContent='Pagar con Mercado Pago';
+};
+function vuelta(){
+  const q=new URLSearchParams(location.search), st=q.get('pago'), n=q.get('n'); if(!st) return;
+  const msg = st==='ok' ? ['¡Gracias por tu compra!',`Pedido ${n} pagado. Te escribimos por WhatsApp para coordinar la entrega.`]
+    : st==='pendiente' ? ['Pago en proceso',`Pedido ${n}: Mercado Pago aún lo está confirmando. Te avisamos apenas se acredite.`]
+    : ['El pago no se completó',`Pedido ${n}: no se cobró nada. Tus piezas siguen en la bolsa para intentarlo de nuevo.`];
+  if(st==='ok'){ cart=[]; saveCart(); }
+  const b=document.createElement('div'); b.className='banner';
+  b.innerHTML=`<div><b class="bt"></b><div class="bd"></div></div><button aria-label="Cerrar">×</button>`;
+  b.querySelector('.bt').textContent=msg[0]; b.querySelector('.bd').textContent=msg[1];
+  b.querySelector('button').onclick=()=>b.remove(); document.body.appendChild(b);
+  history.replaceState(null,'',location.pathname);
+}
+function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('show'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('show'),2400); }
+
+// grid
+function grid(){
+  $('#grid').innerHTML = LOOKS.map(l=>`<div class="card" data-n="${l.n}"><img loading="lazy" src="${l.img}" alt="Look ${l.nombre}"><span>${String(l.n).padStart(2,'0')}<b>${l.nombre}</b></span></div>`).join('');
+  $('#grid').querySelectorAll('.card').forEach(c=>c.onclick=()=>{
+    const n=+c.dataset.n; if(!list.some(l=>l.n===n)) setFilter('all');
+    go(list.findIndex(l=>l.n===n)); $('#stage').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+}
+function setFilter(g){
+  gFilter=g; document.querySelectorAll('#filters button').forEach(b=>b.classList.toggle('on',b.dataset.g===g));
+  const keep = list[cur]?.n; list = g==='all' ? LOOKS.slice() : LOOKS.filter(l=>l.g===g);
+  build(); let i = list.findIndex(l=>l.n===keep); cur = i<0?0:i; layout(); panel(); markTrack(); $('#ghost').textContent=list[cur].nombre.split(' ')[0];
+}
+$('#filters').onclick = e=>{ const b=e.target.closest('button'); if(b) setFilter(b.dataset.g); };
+$('#prev').onclick = ()=>go(cur-1,-1);
+$('#next').onclick = ()=>go(cur+1,1);
+addEventListener('keydown',e=>{ if(e.key==='ArrowRight') go(cur+1,1); if(e.key==='ArrowLeft') go(cur-1,-1); if(e.key==='Escape') document.body.classList.remove('open'); });
+
+// swipe / drag
+let sx=null;
+const st=$('#stage');
+st.addEventListener('pointerdown',e=>{ if(e.target.closest('button')) return; sx=e.clientX; });
+st.addEventListener('pointerup',e=>{ if(sx==null) return; const dx=e.clientX-sx; sx=null; if(Math.abs(dx)>50) dx<0?go(cur+1,1):go(cur-1,-1); });
+// 3D tilt follows the mouse
+st.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse') return; const r=st.getBoundingClientRect(); tilt=((e.clientX-r.left)/r.width-.5)*10; layout(0,false); });
+st.addEventListener('pointerleave',()=>{ tilt=0; layout(0,false); });
+addEventListener('resize',()=>layout());
+
+build(); grid(); renderCart(); vuelta();
+cur = 1; layout(); panel(); markTrack(); $('#ghost').textContent = list[cur].nombre.split(' ')[0];
+</script>
+</body>
+</html>
