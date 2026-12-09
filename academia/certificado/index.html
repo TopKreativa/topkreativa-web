@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificado · Academia Top Kreativa</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0E13;--muted:#5B6270;--soft:#8A909C;--line:#E6E8EC;--accent:#D6006E;--bg:#F4F5F7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100dvh;padding:20px 14px 40px}
+.bar{max-width:980px;margin:0 auto 16px;display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.bar a.logo{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:-.02em}
+.bar a.logo b{color:var(--accent)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:11px 18px;font:600 14px Geist,sans-serif;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:#fff}.btn-light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.sheet-wrap{max-width:980px;margin:0 auto;overflow-x:auto}
+.sheet{width:960px;aspect-ratio:297/210;background:#fff;border-radius:18px;box-shadow:0 1px 2px rgba(15,20,30,.04),0 18px 48px rgba(15,20,30,.1);position:relative;overflow:hidden;margin:0 auto}
+.frame{position:absolute;inset:22px;border:1px solid var(--line);border-radius:12px}
+.glow{position:absolute;right:-160px;top:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(214,0,110,.14),transparent)}
+.in{position:absolute;inset:0;padding:64px 76px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.brand{font-weight:700;font-size:22px;letter-spacing:-.02em}.brand b{color:var(--accent)}
+.brand small{display:block;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:400;margin-top:4px}
+.code{font-family:'Geist Mono',monospace;font-size:12px;color:var(--soft);text-align:right;line-height:1.6}
+.mid{margin:auto 0}
+.k{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.name{font-family:'Instrument Serif',serif;font-size:66px;line-height:1;letter-spacing:-.01em;margin-bottom:22px}
+.txt{font-size:18px;color:var(--muted);line-height:1.55;max-width:680px}
+.txt strong{color:var(--ink);font-weight:600}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.sig{border-top:1px solid var(--ink);padding-top:8px;min-width:240px;font-size:13px;color:var(--muted)}
+.sig b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+.ver{font-size:12px;color:var(--soft);text-align:right;line-height:1.6}
+.msg{max-width:560px;margin:80px auto;text-align:center;color:var(--muted);line-height:1.6}
+.msg h1{color:var(--ink);font-size:28px;font-weight:600;letter-spacing:-.02em;margin-bottom:10px}
+@media print{
+  @page{size:A4 landscape;margin:0}
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .sheet-wrap{max-width:none;overflow:visible}
+  .sheet{width:297mm;height:210mm;aspect-ratio:auto;border-radius:0;box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div class="bar"><a class="logo" href="/academia/">Top<b>Kreativa</b> · Academia</a><div class="btns" id="btns" hidden><button class="btn btn-light" id="copiar">Copiar enlace</button><button class="btn btn-dark" onclick="window.print()">Descargar PDF</button></div></div>
+<div id="out"><div class="msg">Verificando certificado…</div></div>
+<script>
+(function(){
+  var API = "https://eprqklkltrevtrvfhcnt.supabase.co/functions/v1/academia";
+  var c = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
+  var out = document.getElementById("out");
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(x){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x];}); }
+  function no(t){ out.innerHTML = '<div class="msg"><h1>Certificado no encontrado</h1><p>'+esc(t)+'</p><p style="margin-top:16px"><a href="/academia/">Ir a la Academia</a></p></div>'; }
+  if(!/^TK-[A-Z0-9]{8}$/.test(c)) return no("El código no es válido. Revisa que esté completo, por ejemplo TK-ABCD2345.");
+  fetch(API + "/certificado?c=" + encodeURIComponent(c)).then(function(r){ return r.json(); }).then(function(d){
+    if(d.error) return no(d.error);
+    var f = new Date(d.emitido_en).toLocaleDateString("es-CL",{day:"numeric",month:"long",year:"numeric"});
+    document.title = "Certificado de " + d.nombre + " · " + d.titulo;
+    out.innerHTML = '<div class="sheet-wrap"><div class="sheet"><div class="glow"></div><div class="frame"></div><div class="in">'+
+      '<div class="top"><div class="brand">Top<b>Kreativa</b><small>Academia</small></div><div class="code">Certificado N.º '+esc(d.codigo)+'<br>Emitido el '+esc(f)+'</div></div>'+
+      '<div class="mid"><div class="k">Certificado de aprobación</div><div class="name">'+esc(d.nombre)+'</div>'+
+      '<p class="txt">aprobó el curso <strong>«'+esc(d.titulo)+'»</strong> de la Academia Top Kreativa, completando todas sus lecciones y la prueba final con un '+esc(d.nota)+'% de respuestas correctas.</p></div>'+
+      '<div class="foot"><div class="sig"><b>TOPKREATIVA SpA</b>Academia Top Kreativa · Viña del Mar, Chile</div><div class="ver">Verifica este certificado en<br>topkreativa.com/academia/certificado/?c='+esc(d.codigo)+'</div></div>'+
+      '</div></div></div>';
+    document.getElementById("btns").hidden = false;
+    document.getElementById("copiar").onclick = function(){
+      var u = location.href;
+      (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function(){ this && 0; document.getElementById("copiar").textContent = "Enlace copiado"; }).catch(function(){ prompt("Copia este enlace:", u); });
+    };
+  }).catch(function(){ no("No se pudo conectar. Intenta de nuevo en un momento."); });
+})();
+</script>
+</body>
+</html>
