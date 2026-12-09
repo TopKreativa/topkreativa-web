@@ -118,67 +118,67 @@ window.CURSOS = [
  },
  {
   "id": "gestion",
-  "titulo": "Dirige tu negocio con EOS",
+  "titulo": "Dirige tu negocio en una hora a la semana",
   "icono": "gestion",
   "color": "#2F5BFF",
-  "resumen": "Visión, responsables, números semanales y una reunión que hace avanzar al equipo.",
+  "resumen": "Metas claras, un responsable por tarea, tus números a la vista y una reunión semanal que hace avanzar al equipo.",
   "lecciones": [
    {
-    "t": "Visión en una página",
+    "t": "Tu plan en una hoja",
     "min": 5,
-    "html": "<p>Si la meta del negocio vive solo en tu cabeza, tu equipo no puede ayudarte a alcanzarla. El primer paso del modelo EOS (Entrepreneurial Operating System) es escribir hacia dónde vas, en una sola página.</p><h3>Lo que va en esa página</h3><ul class=\"list\"><li><strong>Para qué existe tu negocio</strong> y qué lo hace distinto, en una frase cada uno.</li><li><strong>La meta a 3 años:</strong> ventas, clientes o tamaño que quieres tener.</li><li><strong>El plan del año:</strong> la meta de ventas y de utilidad de este año.</li><li><strong>Las prioridades del trimestre:</strong> de 3 a 7 cosas que tienen que estar hechas en 90 días, cada una con un solo responsable.</li></ul><div class=\"box\"><div class=\"lbl\">Ejemplo</div><p>Una panadería de Quilpué escribe: meta a 3 años, abrir un segundo local. Plan del año, vender $180.000.000. Prioridades del trimestre: lanzar pedidos por WhatsApp (Ana), bajar la merma al 5% (Pedro) y contratar un panadero para la tarde (dueño).</p></div><p>Las prioridades no son tareas del día a día: son proyectos que mueven el negocio hacia la meta. Si todo es prioridad, nada lo es.</p>",
+    "html": "<p>Si la meta del negocio vive solo en tu cabeza, tu equipo no puede ayudarte a alcanzarla. El primer paso para dirigir con orden es escribir hacia dónde vas, en una sola hoja, con palabras simples.</p><h3>Lo que va en tu hoja</h3><ul class=\"list\"><li><strong>Para qué existe tu negocio</strong>, en una frase.</li><li><strong>Dónde quieres estar en 3 años:</strong> ventas, clientes, locales o tamaño del equipo.</li><li><strong>La meta de este año:</strong> cuánto quieres vender y cuánto quieres ganar.</li><li><strong>Las metas de este trimestre:</strong> pocas, concretas y con fecha. Cada una con un solo responsable.</li></ul><div class=\"box\"><div class=\"lbl\">Ejemplo</div><p>Una panadería de Quilpué escribe: en 3 años, un segundo local. Este año, vender $180.000.000. Este trimestre: lanzar pedidos por WhatsApp (Ana), bajar la merma al 5% (Pedro) y contratar un panadero para la tarde (dueño).</p></div><p>Las metas del trimestre no son el trabajo de todos los días: son proyectos que acercan el negocio a la meta del año. Si todo es meta, nada lo es. Mejor tres que se cumplen que diez que quedan a medias.</p>",
     "tareas": [
      "Escribe en una frase para qué existe tu negocio.",
      "Define la meta de ventas de este año.",
-     "Elige 3 prioridades para los próximos 90 días, cada una con un responsable."
+     "Elige tus metas para los próximos 3 meses, cada una con un responsable."
     ]
    },
    {
-    "t": "Un responsable por función",
+    "t": "Un dueño para cada tarea",
     "min": 5,
-    "html": "<p>Cuando todo pasa por el dueño, el negocio no puede crecer más allá de las horas que tiene el dueño. La solución no es contratar más gente: es que cada función tenga un responsable claro.</p><h3>Cómo armar tu tabla de responsabilidades</h3><ul class=\"list\"><li>Haz una lista de las funciones del negocio, no de las personas: ventas y atención, operación o producción, finanzas y administración.</li><li>Debajo de cada función anota 3 a 5 responsabilidades concretas. Por ejemplo, en finanzas: cobranza, pago a proveedores, IVA y reportes.</li><li>Pon <strong>un solo nombre</strong> en cada función. Dos responsables es lo mismo que ninguno.</li><li>Pregúntate por cada persona: ¿lo entiende, lo quiere hacer y tiene la capacidad de hacerlo? Si falta una de las tres, hay que conversar.</li></ul><div class=\"box\"><div class=\"lbl\">Señal de alerta</div><p>Si tu nombre aparece en más de dos funciones, ahí está el cuello de botella. Elige cuál vas a soltar primero y a quién se la vas a traspasar.</p></div>",
+    "html": "<p>Cuando todo pasa por el dueño del negocio, el negocio no puede crecer más allá de las horas que tiene esa persona. La salida no siempre es contratar más gente: muchas veces basta con dejar claro quién responde por qué.</p><h3>Arma tu mapa de responsables</h3><ul class=\"list\"><li>Divide el negocio en áreas, no en personas: vender y atender, producir o entregar, cobrar y administrar.</li><li>En cada área anota lo que hay que cuidar. Por ejemplo, en administración: cobranza, pago a proveedores, impuestos y reportes.</li><li>Pon <strong>un solo nombre</strong> a cargo de cada área. Si dos personas responden por lo mismo, en la práctica no responde nadie.</li><li>Conversa con cada responsable qué se espera de su área y cómo se va a medir.</li></ul><div class=\"box\"><div class=\"lbl\">Señal de alerta</div><p>Si tu nombre aparece en más de dos áreas, ahí está el cuello de botella. Elige qué vas a soltar primero, a quién se lo vas a traspasar y en qué fecha.</p></div>",
     "tareas": [
-     "Haz la lista de funciones de tu negocio.",
+     "Haz la lista de áreas de tu negocio.",
      "Pon un solo responsable en cada una.",
-     "Elige una responsabilidad tuya para traspasar este mes."
+     "Elige una tarea tuya para traspasar este mes."
     ]
    },
    {
-    "t": "Números semanales y lista de problemas",
+    "t": "Tus números cada semana y los problemas a la vista",
     "min": 5,
-    "html": "<p>Esperar el cierre de mes para saber cómo vas es manejar mirando por el espejo retrovisor. Un tablero semanal te muestra los problemas cuando todavía se pueden corregir.</p><h3>Tu tablero semanal</h3><ul class=\"list\"><li>Elige de 5 a 15 números que se puedan medir cada semana: ventas, caja, por cobrar, pedidos atrasados, clientes nuevos, cotizaciones enviadas.</li><li>Cada número tiene una <strong>meta</strong> y un <strong>responsable</strong>.</li><li>Se revisa el mismo día cada semana. Si un número está fuera de meta, pasa a la lista de problemas.</li></ul><h3>La lista de problemas</h3><p>Es una lista abierta donde cualquiera del equipo anota lo que no está funcionando. Cada semana se toman los 3 más importantes y se resuelven de raíz: <strong>identificar</strong> la causa real, <strong>conversar</strong> lo justo y <strong>resolver</strong> con una tarea, un responsable y una fecha.</p><div class=\"box\"><div class=\"lbl\">Ejemplo</div><p>El número «pedidos atrasados» marca 9 contra una meta de 2. En vez de apurar al equipo, se identifica la causa: el proveedor de insumos entrega los jueves. La solución es pedir los lunes. Tarea para Pedro, esta semana.</p></div>",
+    "html": "<p>Esperar el cierre de mes para saber cómo vas es como manejar mirando por el espejo retrovisor. Revisar unos pocos números cada semana te muestra los problemas cuando todavía se pueden corregir.</p><h3>Tu tablero semanal</h3><ul class=\"list\"><li>Elige los números que mejor muestran la salud del negocio. Por ejemplo: ventas, caja, por cobrar, pedidos atrasados, clientes nuevos y cotizaciones enviadas.</li><li>Cada número tiene una <strong>meta</strong> y una persona que lo informa.</li><li>Se mira el mismo día cada semana. Si un número se sale de su meta, pasa a la lista de problemas.</li></ul><h3>La lista de problemas</h3><p>Una lista abierta, en un lugar que todos vean, donde cualquiera del equipo anota lo que no está funcionando. Cada semana se toman los más importantes y se trabajan en tres pasos: <strong>buscar la causa de fondo</strong>, <strong>decidir qué se hace</strong> y <strong>dejar un responsable con fecha</strong>.</p><div class=\"box\"><div class=\"lbl\">Ejemplo</div><p>Los pedidos atrasados llegan a 9 cuando la meta es 2. En vez de apurar al equipo, se busca la causa: el proveedor entrega los jueves. La decisión es pedir los lunes. Responsable: Pedro, esta semana.</p></div>",
     "tareas": [
-     "Elige tus 5 primeros números semanales con su meta.",
-     "Crea la lista de problemas en un lugar que todos vean.",
-     "Resuelve de raíz el problema que más se repite."
+     "Elige tus primeros números semanales con su meta.",
+     "Crea la lista de problemas donde todos la vean.",
+     "Busca la causa de fondo del problema que más se repite."
     ]
    },
    {
-    "t": "Procesos y la reunión semanal",
+    "t": "Procesos simples y una reunión que sirve",
     "min": 6,
-    "html": "<p>Lo que funciona bien en tu negocio tiene que salir igual sin importar quién lo haga. Para eso sirven los procesos escritos, y para mantener todo andando, una reunión semanal con orden fijo.</p><h3>Procesos: 20% del detalle, 80% del resultado</h3><ul class=\"list\"><li>Identifica tus 3 a 7 procesos clave: cómo se vende, cómo se atiende, cómo se entrega, cómo se cobra.</li><li>Escribe cada uno en pasos simples, solo lo importante. Una página por proceso basta.</li><li>Muéstralos al equipo y revisa cada tanto que se sigan.</li></ul><div class=\"box\"><div class=\"lbl\">Agenda de la reunión semanal (60 a 90 minutos, mismo día y hora)</div><p>1. Una buena noticia de cada uno (5 min) · 2. Tablero de números (5 min) · 3. ¿Las prioridades van bien o mal? (5 min) · 4. Novedades de clientes y equipo (5 min) · 5. Tareas de la semana pasada: hechas o no (5 min) · 6. Resolver problemas de la lista, de a uno (el resto del tiempo) · 7. Cierre: tareas nuevas con responsable y nota de la reunión del 1 al 10 (5 min).</p></div><p class=\"legal\">EOS® es una marca de EOS Worldwide. Este curso es un resumen general de sus ideas y no está afiliado a EOS Worldwide.</p>",
+    "html": "<p>Lo que funciona bien en tu negocio tiene que salir igual sin importar quién lo haga. Para eso sirven los procesos escritos. Y para que el plan avance, una reunión semanal corta y siempre igual.</p><h3>Procesos en una página</h3><ul class=\"list\"><li>Identifica las formas de trabajar que más pesan: cómo se vende, cómo se atiende, cómo se entrega, cómo se cobra.</li><li>Escribe cada una en pasos cortos, como una receta. Si no cabe en una página, está muy detallada.</li><li>Muéstrala al equipo, pídele que la siga y ajústala cuando algo cambie.</li></ul><div class=\"box\"><div class=\"lbl\">Una reunión semanal que hace avanzar</div><p>Mismo día, misma hora, una hora como máximo. 1. Los números de la semana. 2. ¿Cómo van las metas del trimestre? 3. ¿Se hicieron los compromisos de la semana pasada? 4. Problemas de la lista: causa, decisión y responsable. 5. Compromisos nuevos, con nombre y fecha.</p></div><p>La clave no es la reunión en sí, sino la constancia: semana a semana, los problemas se resuelven en vez de acumularse.</p>",
     "tareas": [
-     "Haz la lista de tus procesos clave.",
-     "Escribe el primero en una página.",
-     "Agenda la reunión semanal fija con tu equipo."
+     "Haz la lista de tus formas de trabajar más importantes.",
+     "Escribe la primera en una página.",
+     "Agenda la reunión semanal fija con tu equipo, aunque sean dos personas."
     ]
    }
   ],
   "quiz": [
    {
-    "p": "¿Cuántas prioridades por trimestre recomienda el modelo EOS?",
+    "p": "¿Qué conviene hacer con las metas del trimestre?",
     "o": [
-     "Todas las que hagan falta",
-     "Una sola",
-     "De 3 a 7, cada una con un responsable",
-     "Exactamente 10"
+     "Poner todas las que se nos ocurran",
+     "Dejarlas en la cabeza del dueño",
+     "Elegir pocas y concretas, cada una con un solo responsable",
+     "Cambiarlas cada semana"
     ]
    },
    {
-    "p": "Una función del negocio tiene dos responsables. ¿Qué pasa?",
+    "p": "Un área del negocio tiene dos responsables. ¿Qué pasa en la práctica?",
     "o": [
      "Es lo ideal, se reparten el trabajo",
-     "En la práctica es lo mismo que no tener ninguno",
+     "Es lo mismo que no tener ninguno",
      "Mejora la calidad del trabajo",
      "No importa mientras se lleven bien"
     ]
@@ -193,19 +193,19 @@ window.CURSOS = [
     ]
    },
    {
-    "p": "¿Cuál es el orden para resolver un problema de la lista?",
+    "p": "¿Cómo se trabaja un problema de la lista?",
     "o": [
-     "Discutirlo hasta que todos estén de acuerdo",
-     "Asignárselo al dueño",
-     "Esperar a que se resuelva solo",
-     "Identificar la causa, conversar lo justo y resolver con tarea, responsable y fecha"
+     "Se discute hasta que todos estén de acuerdo",
+     "Se le pasa al dueño",
+     "Se espera a que se resuelva solo",
+     "Se busca la causa de fondo, se decide qué hacer y se deja un responsable con fecha"
     ]
    },
    {
-    "p": "¿Cómo debe escribirse un proceso clave?",
+    "p": "¿Cómo debe escribirse un proceso?",
     "o": [
      "Con todo el detalle posible, aunque sean 30 páginas",
-     "En pasos simples, solo lo importante",
+     "En pasos cortos, como una receta, en una página",
      "No hace falta escribirlo si el equipo lo sabe",
      "Solo lo escribe el dueño y no se comparte"
     ]

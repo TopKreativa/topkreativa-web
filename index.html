@@ -88,7 +88,7 @@ p{text-wrap:pretty}
 /* clientes */
 .trust{max-width:1240px;margin:30px auto 0;padding:0 16px;display:flex;align-items:center;justify-content:center;gap:34px;flex-wrap:wrap}
 .trust small{font-size:13px;color:var(--soft);width:100%;text-align:center}
-.trust img{height:44px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.trust img{height:48px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
 .trust img:hover{filter:none;opacity:1}
 .trust .txt{font-weight:600;font-size:18px;color:#9AA0AB;letter-spacing:-.01em}
 /* secciones */
@@ -128,7 +128,7 @@ p{text-wrap:pretty}
 .feats span{font-size:13px;background:var(--fill);border-radius:99px;padding:7px 12px;color:#2A2F38}
 .prod .btn{align-self:flex-start;margin-top:auto}
 /* clientes casos */
-.cases{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .case{padding:30px;display:flex;flex-direction:column;gap:14px}
 .case img{height:58px;width:auto;align-self:flex-start}
 .case h3{font-size:22px;font-weight:600}
@@ -225,7 +225,7 @@ footer a{color:var(--muted)}
   <small>Negocios que ya operan con lo que construimos</small>
   <img src="/media/clientes/logo-ladys.webp" alt="Ladys Lavandería" loading="lazy">
   <img src="/media/clientes/logo-lapancha.webp" alt="La Pancha Plancha" loading="lazy">
-  <span class="txt">Lavandería Ferris</span>
+  <img src="/media/clientes/logo-ferris.webp" alt="Lavandería Ferris" loading="lazy">
 </div>
 
 <section class="sec" id="que-construimos">
@@ -289,6 +289,11 @@ footer a{color:var(--muted)}
       <h3>La Pancha Plancha</h3><span class="where">Santiago · dos lavanderías con reparto a domicilio</span>
       <p>La cambiamos a Spumash desde su sistema anterior en un fin de semana, con todo su historial. Después ajustamos el sistema a su forma de trabajar: sus rutas, sus dos locales y la manera en que cobra a sus clientes.</p>
     </div>
+    <div class="card case lift reveal">
+      <img src="/media/clientes/logo-ferris.webp" alt="Lavandería Ferris" width="480" height="252" loading="lazy">
+      <h3>Lavandería Ferris</h3><span class="where">Calama · faenas mineras de Chuquicamata</span>
+      <p>Lavandería industrial que lava la ropa de los trabajadores de empresas mineras. Le configuramos Spumash para manejar a los trabajadores de cada empresa, sus órdenes con fotos de recepción y entrega, y una factura mensual por empresa.</p>
+    </div>
   </div>
 </section>
 
@@ -296,7 +301,7 @@ footer a{color:var(--muted)}
   <div class="sec-h reveal"><div><div class="kicker">Academia Top Kreativa · gratis</div><h2>Aprende a ordenar tu negocio.</h2></div><p>Cursos de lecciones de cinco minutos, con ejemplos en pesos, una tarea en cada lección y certificado al aprobar.</p></div>
   <div class="acad">
     <a class="card course lift reveal" href="/academia/#/curso/finanzas"><span class="ico" style="background:#E7F7EF;color:#0E9F6E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M16 7h4v4"/></svg></span><h3>Finanzas para tu pyme</h3><p>Caja, margen, cobranza, IVA y deudas.</p><span class="m">6 lecciones · certificado</span></a>
-    <a class="card course lift reveal" href="/academia/#/curso/gestion"><span class="ico" style="background:#EEF2FF;color:#2F5BFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><h3>Dirige tu negocio con EOS</h3><p>Visión, responsables y una reunión que hace avanzar.</p><span class="m">4 lecciones · certificado</span></a>
+    <a class="card course lift reveal" href="/academia/#/curso/gestion"><span class="ico" style="background:#EEF2FF;color:#2F5BFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><h3>Dirige tu negocio en una hora a la semana</h3><p>Metas, responsables y una reunión que hace avanzar.</p><span class="m">4 lecciones · certificado</span></a>
     <a class="card course lift reveal" href="/academia/#/curso/ia"><span class="ico" style="background:#FCE7F1;color:#D6006E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>IA para tu negocio</h3><p>Qué puede hacer hoy y por dónde empezar.</p><span class="m">4 lecciones · certificado</span></a>
     <a class="card course lift reveal" href="/academia/#/curso/digital"><span class="ico" style="background:#FEF3C7;color:#D97706"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><h3>Presencia digital que vende</h3><p>Google, web, redes y WhatsApp trabajando juntos.</p><span class="m">4 lecciones · certificado</span></a>
   </div>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Diagnóstico gratis de tu negocio · Top Kreativa</title>
-<meta name="description" content="Califica tu negocio en 4 minutos: finanzas, uso de IA y tecnología, presencia digital y gestión (modelo EOS). Resultado al instante y recomendaciones concretas, sin costo.">
+<meta name="description" content="Califica tu negocio en 4 minutos: finanzas, uso de IA y tecnología, presencia digital y gestión. Resultado al instante y recomendaciones concretas, sin costo.">
 <meta property="og:title" content="¿Cómo está tu negocio? Diagnóstico gratis en 4 minutos">
 <meta property="og:description" content="Finanzas, IA, presencia digital y gestión. Puntaje por área y qué hacer primero.">
 <meta property="og:url" content="https://topkreativa.com/diagnostico/">
@@ -118,7 +118,7 @@ footer{text-align:center;font-size:12px;color:var(--dim);padding:20px;line-heigh
       <div class="area-chip"><b>Finanzas</b><span>Caja, márgenes, cobranza, impuestos y deudas</span></div>
       <div class="area-chip"><b>IA y tecnología</b><span>Cuánto está automatizado y cuánto se hace a mano</span></div>
       <div class="area-chip"><b>Presencia digital</b><span>Google, web, redes, WhatsApp y publicidad</span></div>
-      <div class="area-chip"><b>Gestión (EOS)</b><span>Visión, equipo, números, problemas, procesos y reuniones</span></div>
+      <div class="area-chip"><b>Gestión</b><span>Metas, responsables, números, problemas, procesos y reuniones</span></div>
     </div>
     <label class="f" for="negocio">Nombre de tu negocio</label>
     <input type="text" id="negocio" autocomplete="organization" placeholder="Ej: Ferretería Los Pinos, Quilpué">
@@ -183,63 +183,63 @@ footer{text-align:center;font-size:12px;color:var(--dim);padding:20px;line-heigh
   </section>
 </main>
 
-<footer>© 2026 TOPKREATIVA SpA · Reñaca Norte 265, oficina 803, Viña del Mar · contacto@topkreativa.com<br>EOS® (Entrepreneurial Operating System) es una marca de EOS Worldwide. Este diagnóstico se inspira en sus seis componentes y no está afiliado a EOS Worldwide.</footer>
+<footer>© 2026 TOPKREATIVA SpA · Reñaca Norte 265, oficina 803, Viña del Mar · contacto@topkreativa.com</footer>
 
 <script>
 (function(){
   var WA = "56938740153";
   var AREAS = {
-    fin:{n:"Finanzas"}, tec:{n:"IA y tecnología"}, dig:{n:"Presencia digital"}, eos:{n:"Gestión (EOS)"}
+    fin:{n:"Finanzas"}, tec:{n:"IA y tecnología"}, dig:{n:"Presencia digital"}, eos:{n:"Gestión"}
   };
   // Cada opción vale 0 a 3. "tip" se usa si la respuesta queda en 0 o 1.
   var Q = [
     {a:"fin",id:"F1",t:"¿La plata del negocio y la tuya están separadas?",o:["Todo sale y entra de la misma cuenta","Cuenta aparte, pero saco cuando necesito","Cuenta aparte y me pago un monto más o menos fijo","Cuenta aparte, sueldo fijo y cada retiro queda anotado"],
-     tip:"Separa la plata del negocio de la tuya. Abre una cuenta solo para el negocio y págate un sueldo fijo cada mes: es la base para saber si el negocio gana o pierde.",l:"/curso/#leccion-1",lt:"Lección 1 del mini curso"},
+     tip:"Separa la plata del negocio de la tuya. Abre una cuenta solo para el negocio y págate un sueldo fijo cada mes: es la base para saber si el negocio gana o pierde.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
     {a:"fin",id:"F2",t:"¿Sabes cuánta plata vas a tener en caja en los próximos 1 a 3 meses?",o:["No, me entero cuando miro la cuenta","Más o menos, lo calculo de cabeza","Tengo una planilla que actualizo a veces","Sí, tengo una proyección semanal al día"],
-     tip:"Arma una proyección de caja semana a semana para los próximos 3 meses. Te avisa con tiempo cuándo va a faltar plata, antes de que sea urgente.",l:"/curso/#leccion-2",lt:"Lección 2 del mini curso"},
+     tip:"Arma una proyección de caja semana a semana para los próximos 3 meses. Te avisa con tiempo cuándo va a faltar plata, antes de que sea urgente.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
     {a:"fin",id:"F3",t:"¿Sabes cuánto ganas realmente en cada venta?",o:["No lo sé","Conozco el precio y algunos costos","Conozco el margen de mis productos o servicios principales","Conozco el margen de cada uno y cuánto debo vender al mes para no perder"],
-     tip:"Calcula tu margen real y tu punto de equilibrio: cuánto tienes que vender al mes para cubrir los costos fijos. Muchos negocios venden harto y aun así pierden.",l:"/curso/#leccion-3",lt:"Calculadora en la lección 3"},
+     tip:"Calcula tu margen real y tu punto de equilibrio: cuánto tienes que vender al mes para cubrir los costos fijos. Muchos negocios venden harto y aun así pierden.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
     {a:"fin",id:"F4",t:"¿Cómo cobras lo que te deben?",o:["Hay clientes que me deben hace más de 60 días y no sé bien cuánto","Cobro cuando me acuerdo","Tengo una lista de deudores y cobro a mano","Se cobra solo: links de pago y recordatorios automáticos"],
-     tip:"Ordena la cobranza: una lista de quién te debe, desde cuándo y cuánto, y cobro con link de pago. Lo que no se cobra a tiempo termina financiando a tus clientes.",l:"/curso/#leccion-4",lt:"Lección 4 del mini curso"},
+     tip:"Ordena la cobranza: una lista de quién te debe, desde cuándo y cuánto, y cobro con link de pago. Lo que no se cobra a tiempo termina financiando a tus clientes.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
     {a:"fin",id:"F5",t:"¿Cómo llegas al pago mensual del IVA (Formulario 29)?",o:["Me atraso o he pagado multas","Llego justo y a veces sin la plata","Al día, separo la plata del IVA cuando puedo","Al día: aparto el IVA de cada venta apenas entra"],
-     tip:"El IVA que cobras no es tuyo: es del SII. Apártalo apenas entra cada venta, en una cuenta o bolsillo aparte, y el día del F29 deja de ser un susto.",l:"/curso/#leccion-5",lt:"Lección 5 del mini curso"},
+     tip:"El IVA que cobras no es tuyo: es del SII. Apártalo apenas entra cada venta, en una cuenta o bolsillo aparte, y el día del F29 deja de ser un susto.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
     {a:"fin",id:"F6",t:"¿Cómo están tus deudas?",o:["Pago gastos del mes con tarjeta, avance o línea de crédito","Tengo deudas caras, pero voy al día","Mis deudas están controladas y tengo un plan para pagarlas","No tengo deudas caras: solo crédito para invertir y crecer"],
-     tip:"Haz una lista de todas tus deudas con su tasa y cuota. Ataca primero la más cara y deja de pagar gastos del mes con tarjeta o línea de crédito.",l:"/curso/#leccion-6",lt:"Lección 6 del mini curso"},
+     tip:"Haz una lista de todas tus deudas con su tasa y cuota. Ataca primero la más cara y deja de pagar gastos del mes con tarjeta o línea de crédito.",l:"/academia/#/curso/finanzas",lt:"Curso de finanzas"},
 
     {a:"tec",id:"T1",t:"¿Con qué manejas tus ventas, pedidos y clientes?",o:["Cuaderno o memoria","WhatsApp y planillas sueltas","Un sistema, pero mucho se hace aparte","Un sistema conectado con pagos, facturación y clientes"],
      tip:"Junta todo en un solo sistema: ventas, clientes, pagos y facturación en el mismo lugar. Cada dato que se copia a mano es un error esperando a pasar.",l:"#contacto",lt:"Te lo podemos construir"},
     {a:"tec",id:"T2",t:"Si un cliente te escribe a las 11 de la noche, ¿qué pasa?",o:["Nadie responde y muchas veces se pierde","Contesto yo cuando puedo, a cualquier hora","Le llega un mensaje automático de ausencia","Un asistente le responde, cotiza y agenda"],
      tip:"Un asistente de IA en tu WhatsApp puede responder, cotizar y agendar a cualquier hora, conectado a tu sistema. Tú atiendes solo lo que de verdad necesita una persona.",l:"#contacto",lt:"Ver cómo funciona"},
     {a:"tec",id:"T3",t:"¿Cuántas horas a la semana se van en tareas repetitivas? (copiar datos, cobrar, contestar lo mismo)",o:["Más de 15 horas","Entre 8 y 15 horas","Entre 3 y 8 horas","Menos de 3 horas"],
-     tip:"Anota durante una semana cada tarea que se repite y cuánto tiempo toma. Las que más horas suman son las primeras que conviene automatizar.",l:"/curso/#leccion-8",lt:"Lección 8: IA en tu negocio"},
+     tip:"Anota durante una semana cada tarea que se repite y cuánto tiempo toma. Las que más horas suman son las primeras que conviene automatizar.",l:"/academia/#/curso/ia",lt:"Curso IA para tu negocio"},
     {a:"tec",id:"T4",t:"¿Usas inteligencia artificial (ChatGPT, Claude, Gemini) en tu negocio?",o:["Nunca","La probé alguna vez","La uso para escribir textos o pedir ideas","Está metida en procesos: atención, reportes o contenido"],
-     tip:"Empieza a usar IA en una tarea concreta esta semana: responder correos, resumir ventas o preparar publicaciones. El salto grande llega cuando se conecta con tus datos.",l:"/curso/#leccion-8",lt:"Lección 8: IA en tu negocio"},
+     tip:"Empieza a usar IA en una tarea concreta esta semana: responder correos, resumir ventas o preparar publicaciones. El salto grande llega cuando se conecta con tus datos.",l:"/academia/#/curso/ia",lt:"Curso IA para tu negocio"},
     {a:"tec",id:"T5",t:"¿Cómo emites tus boletas y facturas?",o:["A mano o no emito","En el portal del SII, una por una","Con un sistema, pero copio los datos","Se emiten solas al vender o al recibir el pago"],
      tip:"Haz que tus boletas y facturas se emitan solas desde tu sistema. Neofolio, una creación de Top Kreativa, emite en el SII directo desde tu sistema.",l:"https://neofolio.app/",lt:"Conocer Neofolio"},
 
     {a:"dig",id:"D1",t:"¿Cómo está tu ficha de Google (la que sale en Google Maps)?",o:["No tengo","Tengo, pero está desactualizada","Actualizada, con fotos y horarios","Actualizada, con reseñas que respondo"],
-     tip:"Completa tu ficha de Google: horarios, fotos reales, WhatsApp y servicios. Pide reseñas a tus clientes felices y respóndelas todas. Es gratis y es donde te buscan primero.",l:"/curso/#leccion-8",lt:"Más en el mini curso"},
+     tip:"Completa tu ficha de Google: horarios, fotos reales, WhatsApp y servicios. Pide reseñas a tus clientes felices y respóndelas todas. Es gratis y es donde te buscan primero.",l:"/academia/#/curso/digital",lt:"Curso de presencia digital"},
     {a:"dig",id:"D2",t:"¿Tienes página web?",o:["No","Sí, pero está vieja o no trae clientes","Sí, actualizada y con botón de WhatsApp","Sí, cotiza, agenda o vende sola, y mido cuántos llegan"],
      tip:"Tu web tiene que hacer algo: cotizar, agendar o llevar al WhatsApp con un mensaje listo. Una web que solo informa no trabaja por ti.",l:"#contacto",lt:"Te la cotizamos"},
     {a:"dig",id:"D3",t:"¿Cómo publicas en redes sociales?",o:["No publico","Cuando me acuerdo","Todas las semanas","Con un calendario y mido qué funciona"],
-     tip:"Publica con un ritmo fijo, aunque sea 2 veces por semana, y mira qué publicaciones traen mensajes. La constancia pesa más que la perfección.",l:"/curso/#leccion-8",lt:"Ideas en la lección 8"},
+     tip:"Publica con un ritmo fijo, aunque sea 2 veces por semana, y mira qué publicaciones traen mensajes. La constancia pesa más que la perfección.",l:"/academia/#/curso/digital",lt:"Curso de presencia digital"},
     {a:"dig",id:"D4",t:"¿Cómo usas WhatsApp en el negocio?",o:["Con mi WhatsApp personal","WhatsApp Business, pero sin configurar","Business con catálogo, respuestas rápidas y etiquetas","Conectado a mi sistema, con varias personas atendiendo"],
      tip:"Pasa a WhatsApp Business y configúralo: catálogo, respuestas rápidas y etiquetas por estado del cliente. Cuando crezcas, conéctalo a tu sistema.",l:"#contacto",lt:"Te ayudamos a conectarlo"},
     {a:"dig",id:"D5",t:"¿Haces publicidad pagada?",o:["Nunca","Promociono publicaciones de vez en cuando","Hago campañas, pero no sé cuánto venden","Hago campañas y mido las ventas o conversaciones que traen"],
      tip:"Antes de gastar en publicidad, define cómo vas a medir si funcionó: mensajes recibidos, cotizaciones o ventas. Publicidad sin medición es plata a ciegas.",l:"#contacto",lt:"Campañas medidas"},
 
-    {a:"eos",id:"E1",t:"¿Tu equipo sabe hacia dónde va el negocio este año?",o:["No hay metas definidas","Las metas están en mi cabeza","Hay metas del año escritas","Visión escrita, plan del año y 3 a 7 prioridades por trimestre que todos conocen"],
-     tip:"Escribe en una página hacia dónde va tu negocio: la meta del año y 3 a 7 prioridades para este trimestre, cada una con un responsable. Compártela con tu equipo.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E1",t:"¿Tu equipo sabe hacia dónde va el negocio este año?",o:["No hay metas definidas","Las metas están en mi cabeza","Hay metas del año escritas","Plan escrito del año y metas del trimestre que todo el equipo conoce"],
+     tip:"Escribe en una hoja hacia dónde va tu negocio: la meta del año y unas pocas metas para este trimestre, cada una con un responsable. Compártela con tu equipo.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"},
     {a:"eos",id:"E2",t:"¿Cada tarea importante tiene un responsable claro?",o:["Todo pasa por mí","Más o menos","Sí, pero no está escrito","Sí: cada uno sabe qué se espera de su puesto, y está escrito"],
-     tip:"Haz una tabla con las funciones del negocio (ventas, operación, finanzas) y pon un solo responsable en cada una. Si todo pasa por ti, el negocio no puede crecer más que tu tiempo.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
-    {a:"eos",id:"E3",t:"¿Miras los números del negocio cada semana?",o:["Solo cuando hay un problema","A fin de mes","Algunos números cada semana","Sí: un tablero semanal de 5 a 15 números, cada uno con meta y responsable"],
-     tip:"Elige 5 números que muestren la salud del negocio (ventas, caja, por cobrar, pedidos, clientes nuevos) y míralos todas las semanas, el mismo día.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+     tip:"Haz una tabla con las funciones del negocio (ventas, operación, finanzas) y pon un solo responsable en cada una. Si todo pasa por ti, el negocio no puede crecer más que tu tiempo.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"},
+    {a:"eos",id:"E3",t:"¿Miras los números del negocio cada semana?",o:["Solo cuando hay un problema","A fin de mes","Algunos números cada semana","Sí: un tablero semanal con mis números clave, cada uno con su meta"],
+     tip:"Elige 5 números que muestren la salud del negocio (ventas, caja, por cobrar, pedidos, clientes nuevos) y míralos todas las semanas, el mismo día.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"},
     {a:"eos",id:"E4",t:"¿Qué pasa con los problemas del día a día?",o:["Se repiten los mismos problemas una y otra vez","Se apagan incendios a medida que aparecen","Se conversan, pero muchos quedan pendientes","Hay una lista y se resuelven de raíz cada semana"],
-     tip:"Lleva una lista de problemas y resuelve cada semana los más importantes de raíz: qué lo causa, quién lo arregla y para cuándo. Apagar incendios no es resolver.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+     tip:"Lleva una lista de problemas y resuelve cada semana los más importantes de raíz: qué lo causa, quién lo arregla y para cuándo. Apagar incendios no es resolver.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"},
     {a:"eos",id:"E5",t:"¿Las formas de trabajar están escritas?",o:["No hay nada escrito","Están en la cabeza de alguien","Las principales están escritas","Escritas, simples y todos las siguen"],
-     tip:"Escribe tus 3 a 5 procesos clave en pasos simples (cómo se vende, cómo se atiende, cómo se cobra). Así el negocio funciona igual aunque cambie la persona.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+     tip:"Escribe tus 3 a 5 procesos clave en pasos simples (cómo se vende, cómo se atiende, cómo se cobra). Así el negocio funciona igual aunque cambie la persona.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"},
     {a:"eos",id:"E6",t:"¿Cómo son las reuniones con tu equipo?",o:["No hay reuniones","Cuando hay urgencias","Una vez por semana, pero sin orden fijo","Semanal, mismo día y hora, con agenda fija"],
-     tip:"Fija una reunión semanal, mismo día y hora, con una agenda corta: números de la semana, avance de prioridades y problemas a resolver. Menos urgencias, más avance.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"}
+     tip:"Fija una reunión semanal, mismo día y hora, con una agenda corta: números de la semana, avance de prioridades y problemas a resolver. Menos urgencias, más avance.",l:"/academia/#/curso/gestion",lt:"Curso de gestión"}
   ];
   var TIT = {F1:"Separa la plata del negocio",F2:"Proyecta tu caja",F3:"Conoce tu margen real",F4:"Ordena la cobranza",F5:"Aparta el IVA",F6:"Controla tus deudas",
     T1:"Todo en un solo sistema",T2:"Atiende a cualquier hora",T3:"Recupera horas de trabajo",T4:"Pon la IA a trabajar",T5:"Facturación automática",
