@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diagnóstico gratis de tu negocio · Top Kreativa</title>
+<meta name="description" content="Califica tu negocio en 4 minutos: finanzas, uso de IA y tecnología, presencia digital y gestión (modelo EOS). Resultado al instante y recomendaciones concretas, sin costo.">
+<meta property="og:title" content="¿Cómo está tu negocio? Diagnóstico gratis en 4 minutos">
+<meta property="og:description" content="Finanzas, IA, presencia digital y gestión. Puntaje por área y qué hacer primero.">
+<meta property="og:url" content="https://topkreativa.com/diagnostico/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://topkreativa.com/media/topkreativa-og.jpg">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,1000&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0D0D0D;--panel:#151515;--line:#2A2A2A;--text:#F5F5F0;--muted:#9A9A94;--dim:#5E5E5A;
+  --magenta:#D6006E;--magenta-soft:rgba(214,0,110,.12);--green:#00C853;--amber:#FFB020;--red:#FF5A6E;
+  --r:12px;--r-sm:8px;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body{min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;max-width:680px;width:100%;margin:0 auto}
+.brand{font-weight:1000;letter-spacing:-.02em;font-size:18px;text-decoration:none}
+.brand b{color:var(--magenta)}
+.step-count{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.bar{height:3px;background:var(--line);max-width:680px;width:calc(100% - 40px);margin:0 auto;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--magenta);transition:width .35s ease}
+main{flex:1;max-width:680px;width:100%;margin:0 auto;padding:28px 20px 40px}
+.screen{display:none;animation:in .3s ease}
+.screen.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{font-family:var(--mono);font-size:12px;color:var(--magenta);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:clamp(30px,7.5vw,44px);line-height:1.04;font-weight:1000;letter-spacing:-.03em;margin-bottom:14px}
+h2{font-size:clamp(23px,6vw,31px);line-height:1.12;font-weight:1000;letter-spacing:-.025em;margin-bottom:10px}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+p.lead{color:var(--muted);font-size:16px;line-height:1.55;margin-bottom:24px}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 26px}
+.area-chip{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:14px}
+.area-chip b{display:block;font-size:15px;margin-bottom:4px}
+.area-chip span{font-size:13px;color:var(--muted);line-height:1.4}
+.opts{display:grid;gap:10px;margin-bottom:22px}
+.opts.grid2{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:var(--r);padding:15px 16px;font:500 16px/1.35 var(--sans);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:#444}
+.opt .dot{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--dim)}
+.opt[aria-pressed="true"]{border-color:var(--magenta);background:var(--magenta-soft)}
+.opt[aria-pressed="true"] .dot{border-color:var(--magenta);background:var(--magenta);box-shadow:inset 0 0 0 3px var(--panel)}
+.grid2 .opt{padding:13px 12px;font-size:15px}
+label.f{display:block;font-size:14px;color:var(--muted);margin:0 0 8px}
+input[type=text]{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:var(--r-sm);padding:14px;font:400 16px/1.4 var(--sans);margin-bottom:18px}
+input:focus{outline:none;border-color:var(--magenta)}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;gap:10px;width:100%;border:0;border-radius:var(--r);padding:17px;font:700 17px var(--sans);cursor:pointer;text-decoration:none;transition:opacity .15s,transform .1s}
+.btn:active{transform:scale(.99)}
+.btn.primary{background:var(--magenta);color:#fff}
+.btn.wa{background:var(--green);color:#04210F}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.back{background:none;border:0;color:var(--muted);font:500 14px var(--sans);margin-top:14px;cursor:pointer;width:100%;padding:8px}
+.note{font-size:13px;color:var(--dim);line-height:1.5;margin-top:16px;text-align:center}
+.err{color:var(--red);font-size:14px;margin:-8px 0 16px;display:none}
+.q-area{display:inline-block;font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:4px 10px;margin-bottom:14px}
+/* resultado */
+.score{display:flex;align-items:center;gap:20px;border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:20px;margin-bottom:16px}
+.ring{flex:none;width:104px;height:104px;position:relative}
+.ring svg{width:104px;height:104px;transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:1000;font-size:30px;letter-spacing:-.03em}
+.score .lvl{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.score p{color:var(--muted);font-size:15px;line-height:1.5}
+.bars{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:18px 18px 8px;margin-bottom:26px}
+.brow{margin-bottom:14px}
+.brow .lab{display:flex;justify-content:space-between;font-size:15px;margin-bottom:7px}
+.brow .lab span{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.brow .track{height:8px;background:#222;border-radius:5px;overflow:hidden}
+.brow .track i{display:block;height:100%;width:0;border-radius:5px;transition:width .8s ease}
+.recs{display:grid;gap:12px;margin:14px 0 26px}
+.rec{border:1px solid var(--line);border-left:3px solid var(--magenta);background:var(--panel);border-radius:var(--r);padding:16px}
+.rec .tag{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.rec p{color:var(--muted);font-size:15px;line-height:1.5;margin-top:4px}
+.rec a{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--text);text-decoration:none;border-bottom:1px solid var(--magenta)}
+.offer{border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:18px;background:linear-gradient(180deg,rgba(214,0,110,.08),transparent)}
+.offer p{color:var(--muted);font-size:15px;line-height:1.5;margin-bottom:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+footer{text-align:center;font-size:12px;color:var(--dim);padding:20px;line-height:1.6}
+@media (max-width:420px){.areas{grid-template-columns:1fr}.score{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Top<b>Kreativa</b></a>
+  <span class="step-count" id="count"></span>
+</header>
+<div class="bar"><i id="bar"></i></div>
+
+<main>
+  <!-- Portada -->
+  <section class="screen on" id="s-intro">
+    <div class="kicker">Diagnóstico gratis · 4 minutos</div>
+    <h1>¿Cómo está tu negocio de verdad?</h1>
+    <p class="lead">Responde 22 preguntas simples y te damos un puntaje de 0 a 100 en cuatro áreas, con lo que conviene arreglar primero. Sin registrarte y al instante.</p>
+    <div class="areas">
+      <div class="area-chip"><b>Finanzas</b><span>Caja, márgenes, cobranza, impuestos y deudas</span></div>
+      <div class="area-chip"><b>IA y tecnología</b><span>Cuánto está automatizado y cuánto se hace a mano</span></div>
+      <div class="area-chip"><b>Presencia digital</b><span>Google, web, redes, WhatsApp y publicidad</span></div>
+      <div class="area-chip"><b>Gestión (EOS)</b><span>Visión, equipo, números, problemas, procesos y reuniones</span></div>
+    </div>
+    <label class="f" for="negocio">Nombre de tu negocio</label>
+    <input type="text" id="negocio" autocomplete="organization" placeholder="Ej: Ferretería Los Pinos, Quilpué">
+    <label class="f">Rubro</label>
+    <div class="opts grid2" id="rubros">
+      <button class="opt" data-rubro="Comercio o tienda" aria-pressed="false"><span class="dot"></span>Comercio o tienda</button>
+      <button class="opt" data-rubro="Restaurante o comida" aria-pressed="false"><span class="dot"></span>Restaurante o comida</button>
+      <button class="opt" data-rubro="Lavandería" aria-pressed="false"><span class="dot"></span>Lavandería</button>
+      <button class="opt" data-rubro="Salud o estética" aria-pressed="false"><span class="dot"></span>Salud o estética</button>
+      <button class="opt" data-rubro="Servicios" aria-pressed="false"><span class="dot"></span>Servicios</button>
+      <button class="opt" data-rubro="Otro" aria-pressed="false"><span class="dot"></span>Otro</button>
+    </div>
+    <p class="err" id="err0">Escribe el nombre de tu negocio y elige un rubro.</p>
+    <button class="btn primary" id="start">Empezar el diagnóstico</button>
+    <p class="note">Tus respuestas no se guardan en ningún servidor: el resultado se calcula en tu teléfono.</p>
+  </section>
+
+  <!-- Pregunta (se rellena por código) -->
+  <section class="screen" id="s-q">
+    <span class="q-area" id="q-area"></span>
+    <h2 id="q-text"></h2>
+    <p class="lead" id="q-help"></p>
+    <div class="opts" id="q-opts"></div>
+    <button class="back" id="q-back">← Volver</button>
+  </section>
+
+  <!-- Resultado -->
+  <section class="screen" id="s-res">
+    <div class="kicker" id="r-kicker">Tu resultado</div>
+    <h2 id="r-title"></h2>
+    <div class="score">
+      <div class="ring">
+        <svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="44" fill="none" stroke="#222" stroke-width="10"/><circle id="r-arc" cx="52" cy="52" r="44" fill="none" stroke="#D6006E" stroke-width="10" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5" style="transition:stroke-dashoffset 1s ease"/></svg>
+        <div class="num" id="r-num">0</div>
+      </div>
+      <div>
+        <div class="lvl" id="r-lvl"></div>
+        <p id="r-desc"></p>
+      </div>
+    </div>
+    <div class="bars" id="r-bars"></div>
+
+    <h3>Lo que conviene hacer primero</h3>
+    <div class="recs" id="r-recs"></div>
+
+    <div class="offer">
+      <h3>¿Quieres que lo revisemos contigo?</h3>
+      <p>Mándanos tu resultado por WhatsApp. Te respondemos qué se puede ordenar o automatizar en tu caso y, si hace falta construir algo, te lo cotizamos por escrito.</p>
+      <a class="btn wa" id="r-wa" href="#" target="_blank" rel="noopener">Enviar mi resultado por WhatsApp</a>
+      <div class="row2">
+        <a class="btn ghost" href="/curso/">Mini curso gratis</a>
+        <button class="btn ghost" id="r-again">Repetir</button>
+      </div>
+    </div>
+    <p class="note">Este diagnóstico es una orientación general. No reemplaza la asesoría de tu contador ni de un abogado.</p>
+  </section>
+</main>
+
+<footer>© 2026 TOPKREATIVA SpA · Reñaca Norte 265, oficina 803, Viña del Mar · contacto@topkreativa.com<br>EOS® (Entrepreneurial Operating System) es una marca de EOS Worldwide. Este diagnóstico se inspira en sus seis componentes y no está afiliado a EOS Worldwide.</footer>
+
+<script>
+(function(){
+  var WA = "56938740153";
+  var AREAS = {
+    fin:{n:"Finanzas"}, tec:{n:"IA y tecnología"}, dig:{n:"Presencia digital"}, eos:{n:"Gestión (EOS)"}
+  };
+  // Cada opción vale 0 a 3. "tip" se usa si la respuesta queda en 0 o 1.
+  var Q = [
+    {a:"fin",id:"F1",t:"¿La plata del negocio y la tuya están separadas?",o:["Todo sale y entra de la misma cuenta","Cuenta aparte, pero saco cuando necesito","Cuenta aparte y me pago un monto más o menos fijo","Cuenta aparte, sueldo fijo y cada retiro queda anotado"],
+     tip:"Separa la plata del negocio de la tuya. Abre una cuenta solo para el negocio y págate un sueldo fijo cada mes: es la base para saber si el negocio gana o pierde.",l:"/curso/#leccion-1",lt:"Lección 1 del mini curso"},
+    {a:"fin",id:"F2",t:"¿Sabes cuánta plata vas a tener en caja en los próximos 1 a 3 meses?",o:["No, me entero cuando miro la cuenta","Más o menos, lo calculo de cabeza","Tengo una planilla que actualizo a veces","Sí, tengo una proyección semanal al día"],
+     tip:"Arma una proyección de caja semana a semana para los próximos 3 meses. Te avisa con tiempo cuándo va a faltar plata, antes de que sea urgente.",l:"/curso/#leccion-2",lt:"Lección 2 del mini curso"},
+    {a:"fin",id:"F3",t:"¿Sabes cuánto ganas realmente en cada venta?",o:["No lo sé","Conozco el precio y algunos costos","Conozco el margen de mis productos o servicios principales","Conozco el margen de cada uno y cuánto debo vender al mes para no perder"],
+     tip:"Calcula tu margen real y tu punto de equilibrio: cuánto tienes que vender al mes para cubrir los costos fijos. Muchos negocios venden harto y aun así pierden.",l:"/curso/#leccion-3",lt:"Calculadora en la lección 3"},
+    {a:"fin",id:"F4",t:"¿Cómo cobras lo que te deben?",o:["Hay clientes que me deben hace más de 60 días y no sé bien cuánto","Cobro cuando me acuerdo","Tengo una lista de deudores y cobro a mano","Se cobra solo: links de pago y recordatorios automáticos"],
+     tip:"Ordena la cobranza: una lista de quién te debe, desde cuándo y cuánto, y cobro con link de pago. Lo que no se cobra a tiempo termina financiando a tus clientes.",l:"/curso/#leccion-4",lt:"Lección 4 del mini curso"},
+    {a:"fin",id:"F5",t:"¿Cómo llegas al pago mensual del IVA (Formulario 29)?",o:["Me atraso o he pagado multas","Llego justo y a veces sin la plata","Al día, separo la plata del IVA cuando puedo","Al día: aparto el IVA de cada venta apenas entra"],
+     tip:"El IVA que cobras no es tuyo: es del SII. Apártalo apenas entra cada venta, en una cuenta o bolsillo aparte, y el día del F29 deja de ser un susto.",l:"/curso/#leccion-5",lt:"Lección 5 del mini curso"},
+    {a:"fin",id:"F6",t:"¿Cómo están tus deudas?",o:["Pago gastos del mes con tarjeta, avance o línea de crédito","Tengo deudas caras, pero voy al día","Mis deudas están controladas y tengo un plan para pagarlas","No tengo deudas caras: solo crédito para invertir y crecer"],
+     tip:"Haz una lista de todas tus deudas con su tasa y cuota. Ataca primero la más cara y deja de pagar gastos del mes con tarjeta o línea de crédito.",l:"/curso/#leccion-6",lt:"Lección 6 del mini curso"},
+
+    {a:"tec",id:"T1",t:"¿Con qué manejas tus ventas, pedidos y clientes?",o:["Cuaderno o memoria","WhatsApp y planillas sueltas","Un sistema, pero mucho se hace aparte","Un sistema conectado con pagos, facturación y clientes"],
+     tip:"Junta todo en un solo sistema: ventas, clientes, pagos y facturación en el mismo lugar. Cada dato que se copia a mano es un error esperando a pasar.",l:"#contacto",lt:"Te lo podemos construir"},
+    {a:"tec",id:"T2",t:"Si un cliente te escribe a las 11 de la noche, ¿qué pasa?",o:["Nadie responde y muchas veces se pierde","Contesto yo cuando puedo, a cualquier hora","Le llega un mensaje automático de ausencia","Un asistente le responde, cotiza y agenda"],
+     tip:"Un asistente de IA en tu WhatsApp puede responder, cotizar y agendar a cualquier hora, conectado a tu sistema. Tú atiendes solo lo que de verdad necesita una persona.",l:"#contacto",lt:"Ver cómo funciona"},
+    {a:"tec",id:"T3",t:"¿Cuántas horas a la semana se van en tareas repetitivas? (copiar datos, cobrar, contestar lo mismo)",o:["Más de 15 horas","Entre 8 y 15 horas","Entre 3 y 8 horas","Menos de 3 horas"],
+     tip:"Anota durante una semana cada tarea que se repite y cuánto tiempo toma. Las que más horas suman son las primeras que conviene automatizar.",l:"/curso/#leccion-8",lt:"Lección 8: IA en tu negocio"},
+    {a:"tec",id:"T4",t:"¿Usas inteligencia artificial (ChatGPT, Claude, Gemini) en tu negocio?",o:["Nunca","La probé alguna vez","La uso para escribir textos o pedir ideas","Está metida en procesos: atención, reportes o contenido"],
+     tip:"Empieza a usar IA en una tarea concreta esta semana: responder correos, resumir ventas o preparar publicaciones. El salto grande llega cuando se conecta con tus datos.",l:"/curso/#leccion-8",lt:"Lección 8: IA en tu negocio"},
+    {a:"tec",id:"T5",t:"¿Cómo emites tus boletas y facturas?",o:["A mano o no emito","En el portal del SII, una por una","Con un sistema, pero copio los datos","Se emiten solas al vender o al recibir el pago"],
+     tip:"Haz que tus boletas y facturas se emitan solas desde tu sistema. Neofolio, una creación de Top Kreativa, emite en el SII directo desde tu sistema.",l:"https://neofolio.app/",lt:"Conocer Neofolio"},
+
+    {a:"dig",id:"D1",t:"¿Cómo está tu ficha de Google (la que sale en Google Maps)?",o:["No tengo","Tengo, pero está desactualizada","Actualizada, con fotos y horarios","Actualizada, con reseñas que respondo"],
+     tip:"Completa tu ficha de Google: horarios, fotos reales, WhatsApp y servicios. Pide reseñas a tus clientes felices y respóndelas todas. Es gratis y es donde te buscan primero.",l:"/curso/#leccion-8",lt:"Más en el mini curso"},
+    {a:"dig",id:"D2",t:"¿Tienes página web?",o:["No","Sí, pero está vieja o no trae clientes","Sí, actualizada y con botón de WhatsApp","Sí, cotiza, agenda o vende sola, y mido cuántos llegan"],
+     tip:"Tu web tiene que hacer algo: cotizar, agendar o llevar al WhatsApp con un mensaje listo. Una web que solo informa no trabaja por ti.",l:"#contacto",lt:"Te la cotizamos"},
+    {a:"dig",id:"D3",t:"¿Cómo publicas en redes sociales?",o:["No publico","Cuando me acuerdo","Todas las semanas","Con un calendario y mido qué funciona"],
+     tip:"Publica con un ritmo fijo, aunque sea 2 veces por semana, y mira qué publicaciones traen mensajes. La constancia pesa más que la perfección.",l:"/curso/#leccion-8",lt:"Ideas en la lección 8"},
+    {a:"dig",id:"D4",t:"¿Cómo usas WhatsApp en el negocio?",o:["Con mi WhatsApp personal","WhatsApp Business, pero sin configurar","Business con catálogo, respuestas rápidas y etiquetas","Conectado a mi sistema, con varias personas atendiendo"],
+     tip:"Pasa a WhatsApp Business y configúralo: catálogo, respuestas rápidas y etiquetas por estado del cliente. Cuando crezcas, conéctalo a tu sistema.",l:"#contacto",lt:"Te ayudamos a conectarlo"},
+    {a:"dig",id:"D5",t:"¿Haces publicidad pagada?",o:["Nunca","Promociono publicaciones de vez en cuando","Hago campañas, pero no sé cuánto venden","Hago campañas y mido las ventas o conversaciones que traen"],
+     tip:"Antes de gastar en publicidad, define cómo vas a medir si funcionó: mensajes recibidos, cotizaciones o ventas. Publicidad sin medición es plata a ciegas.",l:"#contacto",lt:"Campañas medidas"},
+
+    {a:"eos",id:"E1",t:"¿Tu equipo sabe hacia dónde va el negocio este año?",o:["No hay metas definidas","Las metas están en mi cabeza","Hay metas del año escritas","Visión escrita, plan del año y 3 a 7 prioridades por trimestre que todos conocen"],
+     tip:"Escribe en una página hacia dónde va tu negocio: la meta del año y 3 a 7 prioridades para este trimestre, cada una con un responsable. Compártela con tu equipo.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E2",t:"¿Cada tarea importante tiene un responsable claro?",o:["Todo pasa por mí","Más o menos","Sí, pero no está escrito","Sí: cada uno sabe qué se espera de su puesto, y está escrito"],
+     tip:"Haz una tabla con las funciones del negocio (ventas, operación, finanzas) y pon un solo responsable en cada una. Si todo pasa por ti, el negocio no puede crecer más que tu tiempo.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E3",t:"¿Miras los números del negocio cada semana?",o:["Solo cuando hay un problema","A fin de mes","Algunos números cada semana","Sí: un tablero semanal de 5 a 15 números, cada uno con meta y responsable"],
+     tip:"Elige 5 números que muestren la salud del negocio (ventas, caja, por cobrar, pedidos, clientes nuevos) y míralos todas las semanas, el mismo día.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E4",t:"¿Qué pasa con los problemas del día a día?",o:["Se repiten los mismos problemas una y otra vez","Se apagan incendios a medida que aparecen","Se conversan, pero muchos quedan pendientes","Hay una lista y se resuelven de raíz cada semana"],
+     tip:"Lleva una lista de problemas y resuelve cada semana los más importantes de raíz: qué lo causa, quién lo arregla y para cuándo. Apagar incendios no es resolver.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E5",t:"¿Las formas de trabajar están escritas?",o:["No hay nada escrito","Están en la cabeza de alguien","Las principales están escritas","Escritas, simples y todos las siguen"],
+     tip:"Escribe tus 3 a 5 procesos clave en pasos simples (cómo se vende, cómo se atiende, cómo se cobra). Así el negocio funciona igual aunque cambie la persona.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"},
+    {a:"eos",id:"E6",t:"¿Cómo son las reuniones con tu equipo?",o:["No hay reuniones","Cuando hay urgencias","Una vez por semana, pero sin orden fijo","Semanal, mismo día y hora, con agenda fija"],
+     tip:"Fija una reunión semanal, mismo día y hora, con una agenda corta: números de la semana, avance de prioridades y problemas a resolver. Menos urgencias, más avance.",l:"/curso/#leccion-7",lt:"Lección 7 del mini curso"}
+  ];
+  var TIT = {F1:"Separa la plata del negocio",F2:"Proyecta tu caja",F3:"Conoce tu margen real",F4:"Ordena la cobranza",F5:"Aparta el IVA",F6:"Controla tus deudas",
+    T1:"Todo en un solo sistema",T2:"Atiende a cualquier hora",T3:"Recupera horas de trabajo",T4:"Pon la IA a trabajar",T5:"Facturación automática",
+    D1:"Aparece bien en Google",D2:"Una web que trabaje por ti",D3:"Publica con ritmo",D4:"Ordena tu WhatsApp",D5:"Publicidad que se mide",
+    E1:"Define hacia dónde vas",E2:"Un responsable por función",E3:"Mira tus números cada semana",E4:"Resuelve de raíz",E5:"Escribe tus procesos",E6:"Una reunión semanal fija"};
+  var st = {negocio:"", rubro:null, i:0, r:{}};
+  var $ = function(id){ return document.getElementById(id); };
+  function show(id){
+    ["s-intro","s-q","s-res"].forEach(function(s){ $(s).classList.toggle("on", s===id); });
+    window.scrollTo(0,0);
+  }
+  function progress(){
+    var n = st.i;
+    $("count").textContent = (n+1)+" de "+Q.length;
+    $("bar").style.width = (n/Q.length*100)+"%";
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  document.querySelectorAll("[data-rubro]").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll("[data-rubro]").forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
+      st.rubro = b.dataset.rubro;
+    });
+  });
+  $("start").addEventListener("click", function(){
+    st.negocio = $("negocio").value.trim();
+    var ok = st.negocio.length>1 && st.rubro;
+    $("err0").style.display = ok?"none":"block";
+    if(!ok) return;
+    st.i = 0; renderQ(); show("s-q");
+  });
+  function renderQ(){
+    var q = Q[st.i];
+    $("q-area").textContent = AREAS[q.a].n;
+    $("q-text").textContent = q.t;
+    $("q-help").textContent = "Elige la opción que más se parece a tu negocio hoy.";
+    var box = $("q-opts"); box.innerHTML = "";
+    q.o.forEach(function(txt, v){
+      var b = document.createElement("button");
+      b.className = "opt"; b.setAttribute("aria-pressed", st.r[q.id]===v ? "true":"false");
+      b.innerHTML = '<span class="dot"></span>'+esc(txt);
+      b.addEventListener("click", function(){
+        st.r[q.id] = v;
+        box.querySelectorAll(".opt").forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
+        setTimeout(next, 200);
+      });
+      box.appendChild(b);
+    });
+    progress();
+  }
+  function next(){
+    if(st.i < Q.length-1){ st.i++; renderQ(); window.scrollTo(0,0); }
+    else results();
+  }
+  $("q-back").addEventListener("click", function(){
+    if(st.i>0){ st.i--; renderQ(); } else { show("s-intro"); $("count").textContent=""; $("bar").style.width="0"; }
+  });
+
+  function level(p){
+    if(p<40) return {n:"En riesgo", c:"#FF5A6E", d:"Hay varias cosas que hoy dependen de ti o se hacen a mano, y eso pone en riesgo la caja y tu tiempo. La buena noticia: con pocos cambios se nota la diferencia."};
+    if(p<60) return {n:"En construcción", c:"#FFB020", d:"Tienes bases, pero todavía hay fugas de plata y de tiempo. Ordenar dos o tres puntos clave te da un salto grande."};
+    if(p<80) return {n:"Ordenado", c:"#7CDD8A", d:"Tu negocio está bien encaminado. El siguiente paso es automatizar lo que se repite para crecer sin que crezca tu carga."};
+    return {n:"Listo para crecer", c:"#00C853", d:"Tu negocio está ordenado y medido. Estás en el punto ideal para escalar con tecnología e IA a la medida."};
+  }
+  function results(){
+    $("bar").style.width = "100%"; $("count").textContent = "Listo";
+    var sums = {}, max = {};
+    Object.keys(AREAS).forEach(function(k){ sums[k]=0; max[k]=0; });
+    Q.forEach(function(q){ sums[q.a]+= (st.r[q.id]||0); max[q.a]+=3; });
+    var pct = {}, tot=0, totMax=0;
+    Object.keys(AREAS).forEach(function(k){ pct[k]=Math.round(sums[k]/max[k]*100); tot+=sums[k]; totMax+=max[k]; });
+    var all = Math.round(tot/totMax*100);
+    var L = level(all);
+    $("r-kicker").textContent = "Resultado de " + st.negocio;
+    $("r-title").textContent = "Tu negocio tiene " + all + " de 100 puntos.";
+    $("r-lvl").textContent = L.n; $("r-lvl").style.color = L.c;
+    $("r-desc").textContent = L.d;
+    var arc = $("r-arc"); arc.setAttribute("stroke", L.c);
+    var bars = "";
+    Object.keys(AREAS).forEach(function(k){
+      var c = level(pct[k]).c;
+      bars += '<div class="brow"><div class="lab">'+AREAS[k].n+'<span>'+pct[k]+'/100</span></div><div class="track"><i data-w="'+pct[k]+'" style="background:'+c+'"></i></div></div>';
+    });
+    $("r-bars").innerHTML = bars;
+    // recomendaciones: preguntas con menor puntaje, priorizando el área más débil
+    var cand = Q.filter(function(q){ return (st.r[q.id]||0) <= 1; });
+    if(cand.length < 3){ cand = Q.filter(function(q){ return (st.r[q.id]||0) <= 2; }); }
+    cand.sort(function(a,b){ var d=(st.r[a.id]||0)-(st.r[b.id]||0); return d!==0 ? d : pct[a.a]-pct[b.a]; });
+    var picked = [], usedArea = {};
+    cand.forEach(function(q){ if(picked.length<3 && !usedArea[q.a]){ picked.push(q); usedArea[q.a]=1; } });
+    cand.forEach(function(q){ if(picked.length<3 && picked.indexOf(q)<0){ picked.push(q); } });
+    var recs = "";
+    if(st.rubro==="Lavandería"){
+      recs += '<div class="rec"><div class="tag">Para lavanderías</div><h3>Spumash ordena la lavandería completa</h3><p>Órdenes, rutas de retiro y entrega, cobranza con Mercado Pago, facturación y una asistente de IA en WhatsApp, en un solo sistema. Una creación de Top Kreativa.</p><a href="https://spumash.app/" target="_blank" rel="noopener">Conocer Spumash</a></div>';
+    }
+    if(!picked.length){
+      recs += '<div class="rec"><div class="tag">Siguiente nivel</div><h3>Automatizar para crecer</h3><p>Tu base está sólida. Lo que viene es conectar tus sistemas y usar IA con tus propios datos para crecer sin sumar carga.</p><a href="#" data-wa>Conversemos tu caso</a></div>';
+    }
+    picked.forEach(function(q){
+      var href = q.l==="#contacto" ? "#" : q.l;
+      var ext = /^https?:/.test(href) ? ' target="_blank" rel="noopener"' : "";
+      recs += '<div class="rec"><div class="tag">'+AREAS[q.a].n+'</div><h3>'+esc(TIT[q.id]||q.t)+'</h3><p>'+esc(q.tip)+'</p><a href="'+href+'"'+ext+(q.l==="#contacto"?' data-wa':'')+'>'+esc(q.lt)+'</a></div>';
+    });
+    $("r-recs").innerHTML = recs;
+    // WhatsApp con el resultado
+    var lines = [
+      "Hola Top Kreativa, hice el diagnóstico gratis.",
+      "Negocio: "+st.negocio+" ("+st.rubro+")",
+      "Puntaje total: "+all+"/100 ("+L.n+")",
+      "Finanzas: "+pct.fin+" · IA y tecnología: "+pct.tec+" · Presencia digital: "+pct.dig+" · Gestión: "+pct.eos,
+      "Me gustaría que lo revisemos."
+    ];
+    var wa = "https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n"));
+    $("r-wa").href = wa;
+    document.querySelectorAll("[data-wa]").forEach(function(a){ a.href = wa; a.target="_blank"; a.rel="noopener"; });
+    show("s-res");
+    setTimeout(function(){
+      arc.style.strokeDashoffset = 276.5*(1-all/100);
+      document.querySelectorAll(".track i").forEach(function(i){ i.style.width = i.dataset.w+"%"; });
+      var n=0, el=$("r-num"), t=setInterval(function(){ n+=Math.max(1,Math.round(all/30)); if(n>=all){n=all;clearInterval(t);} el.textContent=n; }, 30);
+      if(all===0) el.textContent = 0;
+    }, 150);
+  }
+  $("r-again").addEventListener("click", function(){
+    st.r = {}; st.i = 0; renderQ(); show("s-q");
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mini curso gratis: ordena las finanzas de tu negocio · Top Kreativa</title>
+<meta name="description" content="8 lecciones cortas y gratis para pymes en Chile: separar la plata, flujo de caja, margen y punto de equilibrio, cobranza, IVA y F29, deudas, gestión semanal y cómo usar IA en tu negocio.">
+<meta property="og:title" content="Mini curso gratis: ordena las finanzas de tu negocio">
+<meta property="og:description" content="8 lecciones de 5 minutos, con ejemplos en pesos chilenos y una tarea concreta en cada una.">
+<meta property="og:url" content="https://topkreativa.com/curso/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://topkreativa.com/media/topkreativa-og.jpg">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,1000&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0D0D0D;--panel:#151515;--line:#2A2A2A;--text:#F5F5F0;--muted:#9A9A94;--dim:#5E5E5A;
+  --magenta:#D6006E;--magenta-soft:rgba(214,0,110,.12);--green:#00C853;
+  --r:12px;--r-sm:8px;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+html,body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:rgba(13,13,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;max-width:760px;margin:0 auto}
+.brand{font-weight:1000;letter-spacing:-.02em;font-size:18px;text-decoration:none}
+.brand b{color:var(--magenta)}
+.prog{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.prog i{display:inline-block;width:70px;height:4px;background:var(--line);border-radius:3px;vertical-align:middle;margin-left:8px;overflow:hidden;position:relative}
+.prog i b{position:absolute;inset:0 auto 0 0;background:var(--green);width:0;transition:width .3s}
+main{max-width:760px;margin:0 auto;padding:34px 20px 50px}
+.kicker{font-family:var(--mono);font-size:12px;color:var(--magenta);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:clamp(32px,8vw,50px);line-height:1.03;font-weight:1000;letter-spacing:-.035em;margin-bottom:14px}
+h2{font-size:clamp(24px,6vw,32px);line-height:1.1;font-weight:1000;letter-spacing:-.025em;margin-bottom:12px}
+h3{font-size:17px;font-weight:700;margin:22px 0 8px}
+p{line-height:1.6;font-size:16.5px;color:#D9D9D3;margin-bottom:12px}
+.lead{color:var(--muted);font-size:17px;margin-bottom:24px}
+strong{color:var(--text)}
+.toc{display:grid;gap:8px;margin:8px 0 30px;counter-reset:t}
+.toc a{display:flex;align-items:center;gap:12px;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;font-weight:500;font-size:15.5px}
+.toc a:hover{border-color:#444}
+.toc .n{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.toc a.done .n{background:var(--green);border-color:var(--green);color:#04210F}
+.toc .min{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--dim)}
+.cta-diag{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:34px;background:linear-gradient(180deg,rgba(214,0,110,.08),transparent)}
+.cta-diag p{margin:0;font-size:15px;color:var(--muted)}
+.cta-diag a{flex:none}
+.lesson{border-top:1px solid var(--line);padding:34px 0 10px}
+.lesson .meta{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:10px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:16px 0}
+.box .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--magenta);margin-bottom:8px}
+.box p:last-child{margin-bottom:0}
+ul.list{margin:6px 0 14px 20px}
+ul.list li{line-height:1.55;margin-bottom:6px;color:#D9D9D3}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);font-family:var(--mono);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;font-family:var(--sans)}
+th{color:var(--muted);font-weight:500}
+td.neg{color:#FF5A6E}
+.scroll{overflow-x:auto}
+.task{background:#101810;border:1px solid #1F3A24;border-radius:var(--r);padding:16px 18px;margin:18px 0 8px}
+.task .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+.task label{display:flex;gap:10px;align-items:flex-start;line-height:1.5;margin-bottom:8px;cursor:pointer;font-size:15.5px}
+.task input{margin-top:4px;accent-color:var(--green);width:17px;height:17px;flex:none}
+.done-btn{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:var(--r-sm);padding:10px 14px;font:600 14px var(--sans);cursor:pointer}
+.done-btn[aria-pressed="true"]{border-color:var(--green);color:var(--green)}
+.calc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:10px 0}
+.calc label{font-size:13px;color:var(--muted);display:block}
+.calc input{width:100%;margin-top:6px;background:#0F0F0F;border:1px solid var(--line);color:var(--text);border-radius:var(--r-sm);padding:12px;font:500 16px var(--mono)}
+.calc input:focus{outline:none;border-color:var(--magenta)}
+.calc-out{font-size:16px;line-height:1.55;margin-top:8px}
+.calc-out b{color:var(--green);font-family:var(--mono)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:var(--r);padding:15px 20px;font:700 16px var(--sans);cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--magenta);color:#fff}
+.btn.wa{background:var(--green);color:#04210F}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.end{border:1px solid var(--line);border-radius:var(--r);padding:22px;margin-top:30px;text-align:center}
+.end p{color:var(--muted)}
+.end .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.legal{font-size:13px;color:var(--dim);line-height:1.5;margin-top:24px}
+footer{text-align:center;font-size:12px;color:var(--dim);padding:20px;line-height:1.6;border-top:1px solid var(--line)}
+@media (max-width:560px){.calc{grid-template-columns:1fr}.cta-diag{flex-direction:column;align-items:stretch;text-align:left}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="/">Top<b>Kreativa</b></a>
+  <span class="prog"><span id="pc">0 de 8</span><i><b id="pb"></b></i></span>
+</div></header>
+
+<main>
+  <div class="kicker">Mini curso gratis · 8 lecciones de 5 minutos</div>
+  <h1>Ordena las finanzas de tu negocio.</h1>
+  <p class="lead">Lo básico que todo dueño de pyme en Chile debería manejar, explicado en simple, con ejemplos en pesos y una tarea concreta en cada lección. Sin registrarte.</p>
+
+  <nav class="toc" id="toc">
+    <a href="#leccion-1" data-l="1"><span class="n">1</span>Separa tu plata de la del negocio<span class="min">4 min</span></a>
+    <a href="#leccion-2" data-l="2"><span class="n">2</span>Tu flujo de caja en una planilla<span class="min">5 min</span></a>
+    <a href="#leccion-3" data-l="3"><span class="n">3</span>Margen real y punto de equilibrio<span class="min">6 min</span></a>
+    <a href="#leccion-4" data-l="4"><span class="n">4</span>Cobra a tiempo<span class="min">4 min</span></a>
+    <a href="#leccion-5" data-l="5"><span class="n">5</span>IVA y F29 sin sustos<span class="min">5 min</span></a>
+    <a href="#leccion-6" data-l="6"><span class="n">6</span>Deudas: cuál pagar primero<span class="min">4 min</span></a>
+    <a href="#leccion-7" data-l="7"><span class="n">7</span>Dirige tu negocio en una hora a la semana<span class="min">6 min</span></a>
+    <a href="#leccion-8" data-l="8"><span class="n">8</span>Cómo la IA ayuda a tu negocio<span class="min">5 min</span></a>
+  </nav>
+
+  <div class="cta-diag">
+    <p><strong>¿No sabes por dónde partir?</strong> Haz primero el diagnóstico gratis: en 4 minutos te dice qué lecciones te sirven más.</p>
+    <a class="btn primary" href="/diagnostico/">Hacer el diagnóstico</a>
+  </div>
+
+  <!-- 1 -->
+  <article class="lesson" id="leccion-1">
+    <div class="meta">Lección 1 de 8 · 4 minutos</div>
+    <h2>Separa tu plata de la del negocio</h2>
+    <p>Si el negocio y tú comparten la misma cuenta, nunca vas a saber si el negocio gana o pierde. Pagas el supermercado con la plata de las ventas, pagas un proveedor con tu tarjeta personal, y a fin de mes los números no cuadran con nada.</p>
+    <h3>Cómo hacerlo</h3>
+    <ul class="list">
+      <li><strong>Una cuenta solo para el negocio.</strong> Si tienes empresa, a nombre de la empresa. Si trabajas como persona natural, una cuenta que uses únicamente para el negocio.</li>
+      <li><strong>Págate un sueldo fijo.</strong> Un monto que el negocio pueda sostener, el mismo día cada mes. Es mejor un sueldo modesto y seguro que retiros grandes e irregulares.</li>
+      <li><strong>Cada retiro extra queda anotado.</strong> Si sacas plata fuera del sueldo, se anota con fecha, monto y motivo.</li>
+    </ul>
+    <div class="box"><div class="lbl">Ejemplo</div>
+      <p>Carolina tiene una peluquería que vende $3.500.000 al mes. Saca plata cuando la necesita y siente que "el negocio da para vivir". Cuando separa las cuentas descubre que sus retiros sumaban $1.400.000 al mes y que el negocio, después de pagar todo, dejaba solo $900.000. Estaba usando la plata de los proveedores para vivir. Con un sueldo fijo de $850.000, el negocio vuelve a tener colchón.</p>
+    </div>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Revisa cuánto sacaste del negocio los últimos 3 meses, en total.</label>
+      <label><input type="checkbox"> Define un sueldo fijo mensual que el negocio pueda pagar.</label>
+      <label><input type="checkbox"> Si no la tienes, pide una cuenta solo para el negocio.</label>
+    </div>
+    <button class="done-btn" data-done="1" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 2 -->
+  <article class="lesson" id="leccion-2">
+    <div class="meta">Lección 2 de 8 · 5 minutos</div>
+    <h2>Tu flujo de caja en una planilla</h2>
+    <p>Las ventas no pagan cuentas: la <strong>caja</strong> paga cuentas. Puedes vender mucho y quedarte sin plata porque los clientes pagan tarde o porque se juntan pagos grandes en la misma semana. El flujo de caja te muestra eso <strong>antes</strong> de que pase.</p>
+    <h3>La planilla más simple que funciona</h3>
+    <p>Una fila por semana, para las próximas 13 semanas (3 meses), con cuatro columnas:</p>
+    <div class="scroll"><table>
+      <tr><th>Semana</th><th>Parte con</th><th>Entra</th><th>Sale</th><th>Termina con</th></tr>
+      <tr><td>1 al 7 de enero</td><td>800.000</td><td>1.200.000</td><td>900.000</td><td>1.100.000</td></tr>
+      <tr><td>8 al 14 de enero</td><td>1.100.000</td><td>950.000</td><td>1.700.000</td><td>350.000</td></tr>
+      <tr><td>15 al 21 de enero</td><td>350.000</td><td>1.000.000</td><td>1.550.000</td><td class="neg">−200.000</td></tr>
+    </table></div>
+    <p>En la tercera semana la caja queda negativa: se juntan el arriendo, el IVA y los sueldos. Al verlo con dos semanas de anticipación puedes adelantar cobros, mover un pago a proveedor o conversar con el banco con tiempo, no de urgencia.</p>
+    <h3>Qué anotar</h3>
+    <ul class="list">
+      <li><strong>Entra:</strong> lo que de verdad vas a cobrar esa semana, no lo que vas a facturar.</li>
+      <li><strong>Sale:</strong> arriendo, sueldos, imposiciones, IVA, proveedores, cuotas de créditos y tu sueldo.</li>
+      <li><strong>Actualízala cada semana,</strong> el mismo día. Toma 15 minutos.</li>
+    </ul>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Arma la planilla con las próximas 13 semanas.</label>
+      <label><input type="checkbox"> Anota todos los pagos fijos que ya conoces (arriendo, sueldos, créditos).</label>
+      <label><input type="checkbox"> Marca en rojo la primera semana en que la caja quede baja o negativa.</label>
+    </div>
+    <button class="done-btn" data-done="2" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 3 -->
+  <article class="lesson" id="leccion-3">
+    <div class="meta">Lección 3 de 8 · 6 minutos</div>
+    <h2>Margen real y punto de equilibrio</h2>
+    <p>Para saber si tu negocio gana plata necesitas dos números: cuánto te queda de cada venta y cuánto tienes que vender al mes para no perder.</p>
+    <h3>Margen de cada venta</h3>
+    <p><strong>Margen = precio de venta − costo variable.</strong> El costo variable es lo que gastas solo si vendes: materiales, insumos, comisiones, envío. Usa siempre precios <strong>sin IVA</strong>, porque el IVA no es tuyo.</p>
+    <h3>Punto de equilibrio</h3>
+    <p><strong>Punto de equilibrio = costos fijos del mes ÷ margen de cada venta.</strong> Los costos fijos son los que pagas vendas o no: arriendo, sueldos, luz, sistemas, tu propio sueldo.</p>
+    <div class="box"><div class="lbl">Ejemplo</div>
+      <p>Un servicio cuesta $10.000 sin IVA y su costo variable es $4.000. Margen: $6.000 por servicio. Si los costos fijos son $3.000.000 al mes, el punto de equilibrio es 3.000.000 ÷ 6.000 = <strong>500 servicios al mes</strong> (unos $5.000.000 en ventas sin IVA). Desde el servicio 501, el negocio recién empieza a ganar.</p>
+    </div>
+    <div class="box"><div class="lbl">Calcula el tuyo</div>
+      <div class="calc">
+        <label>Costos fijos al mes ($)<input id="cf" inputmode="numeric" value="3.000.000"></label>
+        <label>Precio promedio sin IVA ($)<input id="pv" inputmode="numeric" value="10.000"></label>
+        <label>Costo variable por venta ($)<input id="cv" inputmode="numeric" value="4.000"></label>
+      </div>
+      <div class="calc-out" id="calc-out"></div>
+    </div>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Suma todos tus costos fijos del mes, incluido tu sueldo.</label>
+      <label><input type="checkbox"> Calcula el margen de tus 3 productos o servicios que más vendes.</label>
+      <label><input type="checkbox"> Pon tus números en la calculadora y compáralos con lo que vendes hoy.</label>
+    </div>
+    <button class="done-btn" data-done="3" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 4 -->
+  <article class="lesson" id="leccion-4">
+    <div class="meta">Lección 4 de 8 · 4 minutos</div>
+    <h2>Cobra a tiempo</h2>
+    <p>Lo que no cobras a tiempo es un préstamo sin interés que le haces a tu cliente, y lo pagas tú con tu caja. Mientras más días pasan, más difícil es cobrar.</p>
+    <h3>Cinco reglas simples</h3>
+    <ul class="list">
+      <li><strong>Plazo claro desde el inicio:</strong> al contado, contra entrega o a 30 días, pero por escrito.</li>
+      <li><strong>Cobra con link de pago:</strong> que pagar sea un clic. Mientras más fácil, más rápido pagan.</li>
+      <li><strong>Lista de quién te debe por antigüedad:</strong> 0 a 30 días, 31 a 60 y más de 60. La última columna es la urgente.</li>
+      <li><strong>Un día fijo de cobranza a la semana:</strong> cobrar "cuando me acuerdo" no funciona.</li>
+      <li><strong>Recordatorios automáticos:</strong> un mensaje antes del vencimiento, otro el día y otro después. Sin que tengas que acordarte.</li>
+    </ul>
+    <div class="box"><div class="lbl">Dato útil</div>
+      <p>Cuando los recordatorios y los links de pago salen solos desde tu sistema, la cobranza deja de depender de que alguien se acuerde. Es de lo primero que conviene automatizar.</p>
+    </div>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Haz la lista de todos los que te deben, con monto y desde cuándo.</label>
+      <label><input type="checkbox"> Elige tu día fijo de cobranza de la semana.</label>
+      <label><input type="checkbox"> Cobra hoy a los tres clientes que más te deben.</label>
+    </div>
+    <button class="done-btn" data-done="4" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 5 -->
+  <article class="lesson" id="leccion-5">
+    <div class="meta">Lección 5 de 8 · 5 minutos</div>
+    <h2>IVA y F29 sin sustos</h2>
+    <p>De cada venta con boleta o factura, una parte no es tuya: es el IVA (19%), y se lo pagas al SII cada mes en el Formulario 29. El problema aparece cuando esa plata se usa para otras cosas y el día del pago no está.</p>
+    <h3>Cómo se calcula, en simple</h3>
+    <p><strong>IVA a pagar = IVA de tus ventas − IVA de tus compras con factura.</strong> Para sacar el IVA de un precio que ya lo incluye, divide por 1,19.</p>
+    <div class="box"><div class="lbl">Ejemplo</div>
+      <p>En el mes vendiste $1.190.000 con IVA incluido: el IVA de tus ventas es $190.000. Compraste insumos con factura por $595.000: el IVA de tus compras es $95.000. Al SII le pagas la diferencia: <strong>$95.000</strong>. Por eso conviene pedir factura en cada compra del negocio.</p>
+    </div>
+    <h3>Plazos</h3>
+    <ul class="list">
+      <li>La regla general es hasta el <strong>día 12</strong> del mes siguiente.</li>
+      <li>Si eres facturador electrónico y declaras y pagas por internet en sii.cl, el plazo llega hasta el <strong>día 20</strong>.</li>
+      <li>Si el día cae en fin de semana o feriado, pasa al día hábil siguiente.</li>
+    </ul>
+    <h3>El hábito que lo resuelve</h3>
+    <p>Aparta el IVA de cada venta apenas entra, en una cuenta o bolsillo aparte. Así el día del F29 la plata ya está ahí.</p>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Calcula cuánto IVA llevas acumulado este mes.</label>
+      <label><input type="checkbox"> Crea una cuenta o bolsillo aparte solo para el IVA.</label>
+      <label><input type="checkbox"> Pídele a tu contador que te confirme tu plazo y tu régimen tributario.</label>
+    </div>
+    <p class="legal">Información general, no asesoría tributaria. Revisa tu caso con tu contador; las fechas oficiales están en sii.cl.</p>
+    <button class="done-btn" data-done="5" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 6 -->
+  <article class="lesson" id="leccion-6">
+    <div class="meta">Lección 6 de 8 · 4 minutos</div>
+    <h2>Deudas: cuál pagar primero</h2>
+    <p>No todas las deudas son malas. Un crédito para comprar una máquina que genera más ventas puede ser una buena decisión. El problema es la deuda cara usada para pagar gastos del mes, porque crece sola.</p>
+    <h3>Ordénalas en una tabla</h3>
+    <ul class="list">
+      <li><strong>Anota cada deuda:</strong> a quién, cuánto debes, cuota mensual y tasa de interés.</li>
+      <li><strong>Paga primero la más cara</strong> (la de mayor tasa: suelen ser avances en efectivo, líneas de crédito y tarjetas), mientras pagas el mínimo en las demás.</li>
+      <li><strong>No pagues gastos del mes con deuda cara.</strong> Si lo estás haciendo, es una señal de que el margen o la cobranza tienen un problema (lecciones 3 y 4).</li>
+      <li><strong>Conversa antes de atrasarte.</strong> Renegociar plazos antes de caer en mora siempre es más fácil que después.</li>
+    </ul>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Haz la tabla con todas tus deudas y su tasa.</label>
+      <label><input type="checkbox"> Marca la más cara: esa es la primera que vas a pagar.</label>
+      <label><input type="checkbox"> Revisa si algún gasto del mes lo estás pagando con deuda cara.</label>
+    </div>
+    <button class="done-btn" data-done="6" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 7 -->
+  <article class="lesson" id="leccion-7">
+    <div class="meta">Lección 7 de 8 · 6 minutos</div>
+    <h2>Dirige tu negocio en una hora a la semana</h2>
+    <p>Muchos negocios no fallan por falta de ventas, sino por desorden: todo pasa por el dueño, los mismos problemas se repiten y nadie mira los números hasta que es tarde. El modelo EOS (Entrepreneurial Operating System), usado por miles de pymes, propone ordenar seis cosas. Aquí va la versión simple.</p>
+    <ul class="list">
+      <li><strong>Visión:</strong> una página con hacia dónde va el negocio, la meta del año y de 3 a 7 prioridades para este trimestre, cada una con un responsable.</li>
+      <li><strong>Personas:</strong> cada función importante (ventas, operación, finanzas) tiene un solo responsable, y está escrito.</li>
+      <li><strong>Datos:</strong> un tablero semanal de 5 a 15 números, cada uno con su meta. Por ejemplo: ventas de la semana, caja, por cobrar, pedidos atrasados y clientes nuevos.</li>
+      <li><strong>Problemas:</strong> una lista abierta donde se anotan, y cada semana se resuelven de raíz los más importantes.</li>
+      <li><strong>Procesos:</strong> tus 3 a 5 formas clave de trabajar escritas en pasos simples, para que salgan igual sin importar quién las haga.</li>
+      <li><strong>Tracción:</strong> una reunión semanal, mismo día y hora, con agenda fija: números, prioridades y problemas.</li>
+    </ul>
+    <div class="box"><div class="lbl">Agenda de la reunión semanal (60 a 90 minutos)</div>
+      <p>1. Una buena noticia de cada uno (5 min) · 2. Revisar el tablero de números (5 min) · 3. ¿Las prioridades del trimestre van bien o mal? (5 min) · 4. Novedades de clientes y equipo (5 min) · 5. Tareas de la semana pasada: ¿hechas o no? (5 min) · 6. Resolver problemas de la lista, de a uno (el resto del tiempo) · 7. Cierre: tareas nuevas con responsable (5 min).</p>
+    </div>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Escribe la meta del año y tus 3 prioridades del trimestre.</label>
+      <label><input type="checkbox"> Elige los 5 números que vas a mirar cada semana.</label>
+      <label><input type="checkbox"> Agenda una reunión semanal fija con tu equipo (aunque sean dos personas).</label>
+    </div>
+    <p class="legal">EOS® es una marca de EOS Worldwide. Esta lección es un resumen general y no está afiliada a EOS Worldwide.</p>
+    <button class="done-btn" data-done="7" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <!-- 8 -->
+  <article class="lesson" id="leccion-8">
+    <div class="meta">Lección 8 de 8 · 5 minutos</div>
+    <h2>Cómo la IA ayuda a tu negocio</h2>
+    <p>La inteligencia artificial no sirve de mucho si solo la usas para escribir textos. El salto grande llega cuando se <strong>conecta con los datos de tu negocio</strong>: tus clientes, tus pedidos, tus pagos. Ahí deja de ser un juguete y empieza a trabajar.</p>
+    <h3>Cinco usos que ya funcionan en pymes</h3>
+    <ul class="list">
+      <li><strong>Atención por WhatsApp a cualquier hora:</strong> un asistente que responde, cotiza con tus precios reales y agenda en tu calendario o en tu ruta.</li>
+      <li><strong>Cobranza que se hace sola:</strong> recordatorios y links de pago que salen solos, y pagos que quedan aplicados en tu sistema.</li>
+      <li><strong>Boletas y facturas automáticas:</strong> se emiten al vender o al recibir el pago, sin copiar datos.</li>
+      <li><strong>Reportes que llegan solos:</strong> cada mañana, los números de ayer en tu WhatsApp o correo, sin armar planillas.</li>
+      <li><strong>Contenido para redes:</strong> ideas, textos, imágenes y videos con tu marca, en una fracción del tiempo.</li>
+    </ul>
+    <div class="box"><div class="lbl">Un caso real</div>
+      <p>Ladys Lavandería, en Concón, opera con un sistema construido por Top Kreativa: una asistente de IA atiende a sus clientes por WhatsApp, agenda retiros y entregas, y los pagos y documentos quedan conectados al mismo sistema. De ese trabajo nació <a href="https://spumash.app/" target="_blank" rel="noopener">Spumash</a>, hoy usado por otras lavanderías. Y para emitir documentos en el SII desde cualquier sistema creamos <a href="https://neofolio.app/" target="_blank" rel="noopener">Neofolio</a>.</p>
+    </div>
+    <h3>Por dónde empezar</h3>
+    <p>Elige la tarea que más horas te quita a la semana y que siempre se hace igual. Esa es la primera candidata para automatizar. Si quieres, la revisamos contigo y te decimos si se puede construir y cuánto cuesta.</p>
+    <div class="task"><div class="lbl">Tarea de hoy</div>
+      <label><input type="checkbox"> Anota las 3 tareas que más tiempo te quitan cada semana.</label>
+      <label><input type="checkbox"> Prueba una IA (Claude, ChatGPT o Gemini) en una de ellas.</label>
+      <label><input type="checkbox"> Cuéntanos cuál te gustaría automatizar.</label>
+    </div>
+    <button class="done-btn" data-done="8" aria-pressed="false">✓ Marcar lección como terminada</button>
+  </article>
+
+  <div class="end">
+    <h2>¿Terminaste? Ahora, a medir.</h2>
+    <p>Haz el diagnóstico para ver en qué estás bien y qué arreglar primero. Si quieres ayuda para automatizar algo, escríbenos.</p>
+    <div class="row">
+      <a class="btn primary" href="/diagnostico/">Hacer el diagnóstico</a>
+      <a class="btn wa" href="https://wa.me/56938740153?text=Hola%20Top%20Kreativa%2C%20hice%20el%20mini%20curso%20y%20quiero%20automatizar%3A%20" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+  <p class="legal">Este curso entrega información general y educativa. No reemplaza la asesoría de un contador, abogado o asesor financiero.</p>
+</main>
+
+<footer>© 2026 TOPKREATIVA SpA · Reñaca Norte 265, oficina 803, Viña del Mar · contacto@topkreativa.com · <a href="/privacidad/">Privacidad</a></footer>
+
+<script>
+(function(){
+  var KEY = "tk_curso_v1", done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { done = {}; }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(done)); } catch(e) {} }
+  function paint(){
+    var n = 0;
+    document.querySelectorAll("[data-done]").forEach(function(b){
+      var on = !!done[b.dataset.done]; if(on) n++;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.textContent = on ? "✓ Lección terminada" : "✓ Marcar lección como terminada";
+    });
+    document.querySelectorAll("#toc a").forEach(function(a){ a.classList.toggle("done", !!done[a.dataset.l]); });
+    document.getElementById("pc").textContent = n + " de 8";
+    document.getElementById("pb").style.width = (n/8*100) + "%";
+  }
+  document.querySelectorAll("[data-done]").forEach(function(b){
+    b.addEventListener("click", function(){ var k=b.dataset.done; done[k] = !done[k]; save(); paint(); });
+  });
+  paint();
+
+  // Calculadora de punto de equilibrio
+  function num(id){ return parseInt(String(document.getElementById(id).value).replace(/[^\d]/g,""),10) || 0; }
+  function clp(n){ return "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function fmt(el){ var v = String(el.value).replace(/[^\d]/g,""); el.value = v ? v.replace(/\B(?=(\d{3})+(?!\d))/g,".") : ""; }
+  function calc(){
+    var cf = num("cf"), pv = num("pv"), cv = num("cv"), out = document.getElementById("calc-out");
+    var m = pv - cv;
+    if(!pv || !cf){ out.innerHTML = "Completa los tres campos."; return; }
+    if(m <= 0){ out.innerHTML = "Con ese precio y ese costo variable <strong>pierdes plata en cada venta</strong>. Antes de vender más, hay que subir el precio o bajar el costo."; return; }
+    var u = Math.ceil(cf / m), pct = Math.round(m / pv * 100);
+    out.innerHTML = "Te quedan <b>" + clp(m) + "</b> por venta (" + pct + "% de margen).<br>" +
+      "Para no perder necesitas vender <b>" + u.toLocaleString("es-CL") + "</b> al mes, unos <b>" + clp(u * pv) + "</b> sin IVA (cerca de " + Math.ceil(u/26).toLocaleString("es-CL") + " al día si trabajas 26 días).";
+  }
+  ["cf","pv","cv"].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener("input", function(){ fmt(el); calc(); });
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
