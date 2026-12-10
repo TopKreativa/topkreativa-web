@@ -37,3 +37,8 @@
 # 09-12-2026: el mini curso pasó a la Academia (los archivos siguen en el repo)
 /curso    /academia/   301!
 /curso/*  /academia/   301!
+# 09-12-2026: portada anterior (oscura) despublicada; los archivos siguen en el repo
+/anterior  /  302!
+/anterior/*  /  302!
+/intro  /  302!
+/intro/*  /  302!
