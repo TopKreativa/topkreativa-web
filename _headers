@@ -1,0 +1,4 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: frame-ancestors 'self' https://*.topkreativa.com https://topkreativa.com https://ladyslavanderia.cl https://*.spumash.app https://spumash.app
