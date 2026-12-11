@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#0D0D0D">
+<meta property="og:title" content="Presupuesto · Estado de pago con resumen por prenda y firma · Lavandería Ferris">
+<meta property="og:description" content="Resumen por prenda y firma al pie de cada estado de pago. Top Kreativa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<title>Presupuesto TK-FER-001 · Estado de pago · Lavandería Ferris</title>
+<style>
+:root{--negro:#0D0D0D;--mag:#D6006E;--verde:#00C853;--crema:#F5F5F0;--gris:#6b6b66;--linea:#e2e1da}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;color:var(--negro);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:10.5pt;line-height:1.5}
+.pag{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;background:var(--crema);padding:.7in .75in .8in}
+.pag:last-child{page-break-after:auto}
+.mono{font-family:"IBM Plex Mono",monospace}
+.marca{font-weight:900;letter-spacing:-.035em}
+.marca span{color:var(--mag)}
+
+/* portada */
+.portada{background:var(--negro);color:var(--crema);padding:.75in}
+.portada .marca{font-size:26pt}
+.portada .eti{position:absolute;top:.8in;right:.75in;font-family:"IBM Plex Mono";font-size:8.5pt;letter-spacing:.12em;color:#9b9b95;text-transform:uppercase}
+.portada .centro{position:absolute;left:.75in;right:.75in;top:3.1in}
+.portada .k{font-family:"IBM Plex Mono";font-size:9pt;letter-spacing:.18em;text-transform:uppercase;color:var(--mag)}
+.portada h1{font-size:50pt;line-height:.98;font-weight:900;letter-spacing:-.04em;margin:14px 0 18px}
+.portada h1 em{font-style:normal;color:var(--mag)}
+.portada .bajada{font-size:13pt;color:#c9c9c2;max-width:5.4in}
+.portada .cliente{position:absolute;left:.75in;bottom:2.2in;display:flex;align-items:center;gap:18px}
+.portada .cliente .logo{background:var(--crema);border-radius:12px;padding:10px 16px}
+.portada .cliente img{height:54px;display:block}
+.portada .cliente .txt{font-size:10pt;color:#9b9b95}
+.portada .cliente .txt b{display:block;color:var(--crema);font-size:14pt;font-weight:700}
+.portada .total{position:absolute;right:.75in;bottom:2.2in;text-align:right}
+.portada .total .n{font-size:38pt;font-weight:900;letter-spacing:-.03em;color:var(--crema)}
+.portada .total .n small{font-size:13pt;font-weight:500;color:#9b9b95;letter-spacing:0}
+.portada .total .l{font-family:"IBM Plex Mono";font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
+.portada .pie{position:absolute;left:.75in;right:.75in;bottom:.7in;border-top:1px solid #2b2b2b;padding-top:14px;display:flex;justify-content:space-between;font-family:"IBM Plex Mono";font-size:8.5pt;color:#8a8a84}
+
+/* interiores */
+.cab{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--negro);padding-bottom:10px;margin-bottom:26px}
+.cab .marca{font-size:15pt}
+.cab .mono{font-size:8pt;color:var(--gris);letter-spacing:.08em;text-transform:uppercase}
+.sec{margin-bottom:24px}
+.sec h2{display:flex;align-items:baseline;gap:12px;font-size:19pt;font-weight:900;letter-spacing:-.03em;margin-bottom:10px}
+.sec h2 .num{font-family:"IBM Plex Mono";font-weight:500;font-size:10pt;color:var(--mag);letter-spacing:.05em}
+p{margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.chip{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:9.5pt;font-weight:500}
+.chip b{color:var(--mag)}
+.dos{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start}
+
+/* pasos */
+.pasos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.paso{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:14px 16px;position:relative}
+.paso .n{font-family:"IBM Plex Mono";font-size:9pt;font-weight:500;color:#fff;background:var(--negro);border-radius:8px;display:inline-block;padding:2px 8px;margin-bottom:8px}
+.paso h3{font-size:11.5pt;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
+.paso p{font-size:9.3pt;color:#3a3a37;margin:0;line-height:1.45}
+.paso.dest{background:var(--negro);border-color:var(--negro);color:var(--crema)}
+.paso.dest .n{background:var(--mag)}
+.paso.dest p{color:#c9c9c2}
+
+/* etiqueta de muestra */
+.muestra{background:#fff;border:1px dashed #b9b8b0;border-radius:6px;width:2.75in;height:2.75in;padding:.17in .19in;display:flex;flex-direction:column;margin:0 auto}
+.muestra img{height:.42in;align-self:center;filter:grayscale(1) contrast(1.4)}
+.muestra .r{border-top:2px solid #111;margin:.08in 0 .07in}
+.muestra .k{font-size:5.5pt;letter-spacing:.16em;font-weight:700;color:#333}
+.muestra .nom{font-size:17pt;font-weight:900;line-height:1;letter-spacing:-.02em;margin:2px 0 .07in}
+.muestra .ot{font-size:13pt;font-weight:700;letter-spacing:-.01em}
+.muestra .bol{margin-top:auto;background:#111;color:#fff;border-radius:5px;display:flex;justify-content:space-between;align-items:center;padding:5px 9px}
+.muestra .bol span{font-size:5.5pt;letter-spacing:.14em;font-weight:700}
+.muestra .bol b{font-size:17pt;font-weight:900}
+.muestra .pie{display:flex;justify-content:space-between;font-size:5pt;margin-top:5px;color:#333}
+.leyenda{font-family:"IBM Plex Mono";font-size:8pt;color:var(--gris);text-align:center;margin-top:8px}
+.impresora{margin-top:16px;background:#fff;border-left:4px solid var(--verde);border-radius:8px;padding:10px 14px;font-size:9.3pt}
+.impresora b{display:block;font-size:10pt}
+
+/* checklist */
+.check{list-style:none}
+.check li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:9.8pt}
+.check li .c{flex:0 0 18px;height:18px;border:2px solid var(--negro);border-radius:5px;margin-top:2px}
+.check li b{font-weight:700}
+
+/* valor */
+.tabla{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--linea);border-radius:12px;overflow:hidden;font-size:10pt}
+.tabla td{padding:11px 16px;border-bottom:1px solid var(--linea)}
+.tabla tr:last-child td{border-bottom:0}
+.tabla td:last-child{text-align:right;font-family:"IBM Plex Mono";font-weight:500;white-space:nowrap}
+.tabla .h{font-family:"IBM Plex Mono";font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);background:#fafaf7}
+.tabla .desc td{color:var(--mag)}
+.tabla .sub td{background:#fafaf7;font-weight:700}
+.tabla .tot td{background:var(--negro);color:var(--crema);font-size:13pt;font-weight:900}
+.tabla .tot td:last-child{color:#fff;font-family:"DM Sans";font-weight:900;font-size:16pt;letter-spacing:-.02em}
+.tabla .iva td{color:var(--gris);font-size:9.3pt}
+.nota{font-size:8.8pt;color:var(--gris);margin-top:8px}
+
+/* condiciones */
+.conds{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cond{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:13px 16px;font-size:9.4pt}
+.cond .t{font-family:"IBM Plex Mono";font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-bottom:5px}
+.cond.si .t{color:#00963f}
+.cond.no .t{color:var(--gris)}
+.cond.ad{grid-column:1 / -1;border-color:var(--mag);background:#fff5fa}
+.cond.ad .t{color:var(--mag)}
+.cond p{margin:0}
+
+.pagpie{position:absolute;left:.75in;right:.75in;bottom:.45in;display:flex;justify-content:space-between;font-family:"IBM Plex Mono";font-size:7.5pt;color:var(--gris)}
+.firma{position:absolute;left:.75in;right:.75in;bottom:.5in;display:flex;justify-content:space-between;align-items:center;background:var(--negro);color:var(--crema);border-radius:12px;padding:16px 20px}
+.firma .marca{font-size:16pt}
+.firma .d{font-family:"IBM Plex Mono";font-size:8.5pt;color:#bdbdb6;text-align:right;line-height:1.6}
+.bajar{position:absolute;right:.75in;top:1.25in;display:inline-block;background:var(--mag);color:#fff;text-decoration:none;font-weight:700;font-size:10pt;padding:9px 16px;border-radius:8px}
+@media screen{
+  body{background:#1b1b1b}
+  .pag{margin:24px auto;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.35);height:auto;padding-bottom:.5in}
+  .portada{height:9in}
+  .pag:not(.portada) .pagpie{position:static;margin-top:18px}
+}
+@media screen and (max-width:860px){
+  body{font-size:15px}
+  .pag{width:auto;height:auto;margin:0;border-radius:0;padding:28px 20px 56px;box-shadow:none;border-bottom:1px solid #2a2a2a}
+  .portada{height:auto;min-height:auto;display:flex;flex-direction:column;gap:28px}
+  .portada .eti,.portada .centro,.portada .cliente,.portada .total,.portada .pie,.bajar{position:static}
+  .portada h1{font-size:40pt}
+  .portada .total{text-align:left}
+  .portada .pie{flex-direction:column;gap:4px;margin-top:auto}
+  .bajar{align-self:flex-start}
+  .dos,.pasos,.conds{grid-template-columns:1fr}
+  .cab{flex-direction:column;gap:4px}
+  .pagpie{position:static;margin-top:20px}
+}
+@media print{.bajar{display:none}}
+
+/* ejemplo del estado de pago */
+.ej{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:16px 18px;font-size:9.3pt}
+.ej .t{font-weight:900;font-size:11.5pt;margin-bottom:6px}
+.ej .f{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #eeede8;padding:5px 0}
+.ej .f .c{text-align:right;font-weight:700;white-space:nowrap}
+.ej .f .c small{display:block;font-weight:400;font-size:7.5pt;color:var(--gris)}
+.ej .f.tot{border-bottom:0;font-weight:900;font-size:10.5pt;padding-top:8px}
+.ej .fir{margin:14px 0 0 auto;width:2.2in;text-align:center}
+.ej .fir .esp{height:.55in;border:1.5px dashed #c9c8c0;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--gris);font-family:"IBM Plex Mono";font-size:7.5pt}
+.ej .fir .l{border-top:1.5px solid #222;margin-top:6px;padding-top:4px;font-size:8.5pt}
+.ej .fir .l span{display:block;color:var(--gris);font-size:7.8pt}
+.partes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.parte{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:12px 16px;font-size:9.2pt;line-height:1.55}
+.parte .t{font-family:"IBM Plex Mono";font-size:7.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--mag);margin-bottom:4px}
+.parte b{font-size:10pt}
+.resp{display:flex;gap:12px;margin-top:6px}
+.resp a{flex:1;text-align:center;text-decoration:none;font-weight:900;font-size:13pt;padding:14px 10px;border-radius:12px;letter-spacing:-.01em}
+.resp .si{background:var(--verde);color:#fff}
+.resp .no{background:#fff;color:var(--negro);border:2px solid var(--negro)}
+.resp-nota{font-size:8.6pt;color:var(--gris);margin-top:8px;text-align:center}
+@media screen and (max-width:860px){.partes{grid-template-columns:1fr}.resp{flex-direction:column}}
+@media print{.resp,.resp-nota{display:none}}
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="pag portada">
+  <div class="marca">Top<span>Kreativa</span></div>
+  <div class="eti">Presupuesto TK-FER-001 · 11-12-2026</div>
+  <div class="centro">
+    <div class="k">Personalización Spumash</div>
+    <h1>Estado de pago<br><em>por prenda</em></h1>
+    <p class="bajada">Al final de cada estado de pago, el total de cada prenda del mes con su monto, el total de prendas y la firma de la lavandería al pie.</p>
+  </div>
+  <div class="cliente">
+    <div class="logo"><img src="/media/clientes/logo-ferris.webp" alt="Lavandería Ferris"></div>
+    <div class="txt">Preparado para<b>Lavandería Ferris</b></div>
+  </div>
+  <div class="total">
+    <div class="l">Inversión con descuento</div>
+    <div class="n">$35.000 <small>+ IVA</small></div>
+  </div>
+  <div class="pie"><span>topkreativa.com</span><span>contacto@topkreativa.com</span><span>+56 9 3874 0153</span></div>
+</section>
+
+<!-- PÁGINA 2 -->
+<section class="pag">
+  <div class="cab"><div class="marca">Top<span>Kreativa</span></div><div class="mono">Presupuesto TK-FER-001 · Lavandería Ferris</div></div>
+
+  <div class="partes">
+    <div class="parte"><div class="t">De</div><b>TOPKREATIVA SpA</b><br>RUT 78.553.593-6<br>Servicios informáticos y publicidad<br>Reñaca Norte 265, of. 803, Viña del Mar<br>contacto@topkreativa.com · +56 9 3874 0153</div>
+    <div class="parte"><div class="t">Para</div><b>Lavandería Karen Camila Olivares Valencia E.I.R.L.</b><br>RUT 77.160.992-9<br>Nombre de fantasía: Lavandería Ferris<br>Calama, Región de Antofagasta<br>Fecha: 11-12-2026 · Válido por 15 días</div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="num">01</span>Qué se pide</h2>
+    <div class="dos">
+      <div>
+        <p>Las empresas clientes piden que el estado de pago que se les manda cada mes traiga <b>el total de cada prenda</b> lavada a todos sus trabajadores, y que venga <b>firmado</b> por la lavandería.</p>
+        <p>Por ejemplo: «en este estado de pago se lavaron 353 buzos piloto, 98 bolsos y 84 capuchones».</p>
+        <div class="chips">
+          <span class="chip"><b>1</b> Total por prenda</span>
+          <span class="chip"><b>2</b> Monto chico abajo de cada una</span>
+          <span class="chip"><b>3</b> Total de prendas del mes</span>
+          <span class="chip"><b>4</b> Firma de Karen al pie</span>
+        </div>
+        <p style="margin-top:10px">Todo sale <b>solo</b> del sistema: no hay que sumar nada a mano.</p>
+      </div>
+      <div>
+        <div class="ej">
+          <div class="t">Resumen por prenda</div>
+          <div class="f"><span>Buzo piloto</span><span class="c">353 prendas<small>$504.084</small></span></div><div class="f"><span>Bolsos</span><span class="c">98 prendas<small>$46.648</small></span></div><div class="f"><span>Bolsas</span><span class="c">93 prendas<small>$11.067</small></span></div><div class="f"><span>Capuchón, gorro, jockey, pasamontaña, ropa interior</span><span class="c">84 prendas<small>$31.998</small></span></div><div class="f"><span>Chaleco reflectante (geólogo)</span><span class="c">70 prendas<small>$44.152</small></span></div><div class="f"><span>Otras prendas (9 tipos)</span><span class="c">74 prendas<small>$61.523</small></span></div>
+          <div class="f tot"><span>Total de prendas</span><span class="c">772 prendas<small>$699.472</small></span></div>
+          <div class="fir"><div class="esp">aquí va la firma</div><div class="l">Karen Olivares Valencia<span>Lavandería Ferris</span></div></div>
+        </div>
+        <div class="leyenda">Ejemplo con New Tech Copper · noviembre 2026</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" style="margin-top:20px">
+    <h2><span class="num">02</span>Qué haremos</h2>
+    <div class="pasos">
+      <div class="paso"><span class="n">01</span><h3>Resumen por prenda</h3><p>Al final del estado de pago (PDF y Excel): cada prenda con su cantidad y el monto chico abajo, y el total de prendas. Cuentan todas: también bolsos y bolsas.</p></div>
+      <div class="paso"><span class="n">02</span><h3>Firma al pie</h3><p>Aislamos la firma de Karen de la foto, sin fondo. Queda guardada en el servidor (no en la app) y sale solo en el estado de pago.</p></div>
+      <div class="paso"><span class="n">03</span><h3>Revisión y prueba</h3><p>Revisión independiente y prueba con los datos reales de noviembre antes de publicar.</p></div>
+      <div class="paso dest"><span class="n">04</span><h3>Publicación</h3><p>Queda en la app de Ferris, en «Empresas», y se actualiza el manual de Spumi para que sepa explicarlo.</p></div>
+    </div>
+  </div>
+  <div class="pagpie"><span>Top Kreativa · Spumash</span><span>2 / 3</span></div>
+</section>
+
+<!-- PÁGINA 3 -->
+<section class="pag">
+  <div class="cab"><div class="marca">Top<span>Kreativa</span></div><div class="mono">Presupuesto TK-FER-001 · Lavandería Ferris</div></div>
+  <div class="sec">
+    <h2><span class="num">03</span>Inversión</h2>
+    <table class="tabla">
+      <tr class="h"><td>Detalle</td><td>Valor</td></tr>
+      <tr><td>Análisis del pedido y diseño del resumen · 0,25 h × $35.000</td><td>$8.750</td></tr>
+      <tr><td>Programación del resumen por prenda (PDF y Excel) · 0,5 h × $35.000</td><td>$17.500</td></tr>
+      <tr><td>Firma: aislarla, guardarla segura y ponerla al pie · 0,25 h × $35.000</td><td>$8.750</td></tr>
+      <tr><td>Revisión independiente, pruebas y correcciones · 0,25 h × $35.000</td><td>$8.750</td></tr>
+      <tr><td>Publicación, verificación en línea y manual de Spumi · 0,25 h × $35.000</td><td>$8.750</td></tr>
+      <tr><td>Uso de inteligencia artificial (tokens) en desarrollo y revisión</td><td>$1.350</td></tr>
+      <tr><td>Plataformas: servidor, app y código (Supabase, Netlify, GitHub)</td><td>Incluido en su plan</td></tr>
+      <tr class="sub"><td>Subtotal · 1,5 h hombre + IA</td><td>$53.850</td></tr>
+      <tr class="desc"><td>Descuento clienta Top Kreativa · 35%</td><td>−$18.850</td></tr>
+      <tr class="tot"><td>Total neto</td><td>$35.000</td></tr>
+      <tr class="iva"><td>IVA 19%</td><td>$6.650</td></tr>
+      <tr class="iva"><td><b>Total con IVA</b></td><td><b>$41.650</b></td></tr>
+    </table>
+    <p class="nota">Valor hora hombre: $35.000 + IVA. Se emite factura electrónica de TOPKREATIVA SpA.</p>
+  </div>
+
+  <div class="sec">
+    <h2><span class="num">04</span>Plazo y condiciones</h2>
+    <div class="conds">
+      <div class="cond"><div class="t">Plazo</div><p>1 a 2 días hábiles desde la aceptación.</p></div>
+      <div class="cond"><div class="t">Pago</div><p>Al aceptar el presupuesto, por transferencia. Se factura junto con la mensualidad o aparte, como prefieras.</p></div>
+      <div class="cond si"><div class="t">✓ Incluye</div><p>Todos los ajustes necesarios para que el resumen por prenda y la firma funcionen bien en el estado de pago de todas tus empresas clientes.</p></div>
+      <div class="cond no"><div class="t">✕ No incluye</div><p>Cambios en las facturas electrónicas ni en otros informes de la app.</p></div>
+      <div class="cond ad"><div class="t">+ Adicionales</div><p>Agregar otros datos al estado de pago o hacerlo de otra forma que la descrita aquí se cotiza como adicional o en un presupuesto nuevo.</p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="num">05</span>Tu respuesta</h2>
+    <div class="resp">
+      <a class="si" href="https://wa.me/56938740153?text=Hola%2C%20ACEPTO%20el%20presupuesto%20TK-FER-001%20%28Estado%20de%20pago%3A%20resumen%20por%20prenda%20y%20firma%29%20por%20%2435.000%20%2B%20IVA.%20Karen%20%C2%B7%20Lavander%C3%ADa%20Ferris" target="_blank" rel="noopener">✓ Acepto</a>
+      <a class="no" href="https://wa.me/56938740153?text=Hola%2C%20NO%20ACEPTO%20el%20presupuesto%20TK-FER-001%20%28Estado%20de%20pago%3A%20resumen%20por%20prenda%20y%20firma%29.%20Motivo%3A%20" target="_blank" rel="noopener">✕ Rechazo</a>
+    </div>
+    <p class="resp-nota">Al apretar se abre WhatsApp con tu respuesta lista para enviar a Top Kreativa.</p>
+  </div>
+  <div class="pagpie"><span>TOPKREATIVA SpA · RUT 78.553.593-6</span><span>3 / 3</span></div>
+</section>
+</body>
+</html>
